@@ -35,18 +35,24 @@
 </div>
 <div class="result" style="background:#f4f6f5;border:1px solid var(--line)">
 <div class="eyebrow" style="color:var(--muted)">Azioni, obbligazioni e criptovalute</div><h3 style="margin-top:7px">Prezzo di mercato</h3>
-<svg viewBox="0 0 320 158" role="img" aria-label="Grafico schematico del prezzo di mercato che sale e scende nel tempo">
-<title>Prezzo di mercato variabile</title>
+<svg viewBox="0 0 320 158" role="img" aria-label="Scenario illustrativo con prezzo iniziale tratteggiato e fasi sotto il prezzo di acquisto evidenziate in ambra. Vendere in quelle fasi comporta una perdita sul prezzo.">
+<title>Oscillazioni del prezzo e zone di vendita sotto il prezzo di acquisto</title>
+<defs><clipPath id="marketBelowPurchase"><rect x="22" y="68" width="281" height="60"/></clipPath></defs>
 <path d="M22 18 V128 H303" stroke="#a1b5a8" stroke-width="1.5" fill="none"/>
-<path d="M22 42 H303 M22 82 H303" stroke="#dce7e1" stroke-width="1" stroke-dasharray="4 5"/>
-<path d="M32 68 L56 48 L81 87 L106 99 L133 53 L158 71 L183 31 L209 54 L235 91 L262 63 L293 78" stroke="#687e89" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="32" cy="68" r="4" fill="#687e89"/><circle cx="293" cy="78" r="4" fill="#687e89"/>
+<path d="M32 68 L48 40 L61 54 L77 97 L91 119 L108 82 L123 48 L137 59 L150 105 L165 86 L179 115 L195 54 L210 34 L224 87 L240 117 L254 74 L269 51 L282 93 L293 109 L293 68 L32 68 Z" fill="#eed8ac" fill-opacity=".85" clip-path="url(#marketBelowPurchase)"/>
+<path d="M22 68 H303" stroke="#71827c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="24" y="11" width="147" height="18" rx="4" fill="#f4f6f5"/>
+<text x="29" y="24" font-size="11" font-weight="700" fill="#51645e">Prezzo iniziale di acquisto</text>
+<path d="M32 68 L48 40 L61 54 L77 97 L91 119 L108 82 L123 48 L137 59 L150 105 L165 86 L179 115 L195 54 L210 34 L224 87 L240 117 L254 74 L269 51 L282 93 L293 109" stroke="#687e89" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 68 L48 40 L61 54 L77 97 L91 119 L108 82 L123 48 L137 59 L150 105 L165 86 L179 115 L195 54 L210 34 L224 87 L240 117 L254 74 L269 51 L282 93 L293 109" stroke="#9d762c" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#marketBelowPurchase)"/>
+<circle cx="32" cy="68" r="4" fill="#51645e"/>
 <text x="302" y="148" font-size="11" fill="#51645e" text-anchor="end">Tempo →</text>
 </svg>
-<strong>Quotazione variabile</strong><p style="margin:7px 0 0">Il prezzo di mercato può salire o scendere anche durante una breve attesa, incidendo sul margine della compravendita.</p>
+<div style="display:flex;align-items:center;gap:8px;font-size:12px;font-weight:650;color:#71541f;margin:0 0 10px"><span aria-hidden="true" style="width:12px;height:12px;flex-shrink:0;border-radius:3px;background:#eed8ac;border:1px solid #c5a36b"></span>Vendita sotto il prezzo di acquisto = perdita sul prezzo</div>
+<strong>Quotazione variabile</strong><p style="margin:7px 0 0">Nelle zone color ambra il prezzo è inferiore a quello di acquisto: vendendo in quei momenti si realizza una perdita sul prezzo, prima di eventuali interessi, dividendi e costi.</p>
 </div>
 </div>
-<p class="muted" style="margin-top:9px">Grafici puramente illustrativi: confrontano il nominale dei prestiti con le quotazioni degli altri strumenti, non i loro rendimenti o rischi.</p>
+<p class="muted" style="margin-top:9px">Grafici schematici, non quotazioni reali: le discese sono scelte per illustrare il meccanismo, non la loro frequenza effettiva. Si confrontano il nominale dei prestiti e le quotazioni degli altri strumenti, non i rispettivi rendimenti o rischi.</p>
 <div class="grid" style="margin-top:20px">
 <div style="border-top:3px solid var(--green);padding-top:12px"><h3>Prestiti / Note</h3><p>Il capitale residuo è il riferimento per impostare il premio o lo sconto di vendita.</p></div>
 <div style="border-top:3px solid #a1b5a8;padding-top:12px"><h3>Azioni e cripto</h3><p>Il prezzo di scambio è determinato dal mercato e può variare in ogni momento.</p></div>
