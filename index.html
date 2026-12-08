@@ -22,16 +22,19 @@
 <div class="grid two" style="margin-top:20px">
 <div class="result" style="background:#eff7f1;border:1px solid #d5e6da">
 <div class="eyebrow">Prestiti / Note su Mintos</div><h3 style="margin-top:7px">Capitale nominale residuo</h3>
-<svg viewBox="0 0 320 158" role="img" aria-label="Grafico schematico del capitale nominale residuo: linea orizzontale tra un rimborso e l'altro">
-<title>Nominale residuo costante in assenza di rimborsi</title>
+<svg viewBox="0 0 320 158" role="img" aria-label="Nominale residuo costante tra i rimborsi. Fascia verde: margine positivo ipotetico se la vendita a premio viene conclusa a un prezzo sufficiente a coprire i costi.">
+<title>Margine potenziale di una vendita a premio</title>
 <path d="M22 18 V128 H303" stroke="#a1b5a8" stroke-width="1.5" fill="none"/>
-<path d="M22 42 H303 M22 82 H303" stroke="#d3e2d7" stroke-width="1" stroke-dasharray="4 5"/>
-<path d="M32 68 H293" fill="none" stroke="#147b53" stroke-width="4" stroke-linecap="round"/>
-<circle cx="32" cy="68" r="4" fill="#147b53"/><circle cx="293" cy="68" r="4" fill="#147b53"/>
-<text x="162" y="55" font-size="12" font-weight="700" fill="#147b53" text-anchor="middle">Riferimento nominale</text>
+<rect x="32" y="46" width="261" height="22" rx="3" fill="#b3dfc1"/>
+<path d="M32 68 H293" fill="none" stroke="#147b53" stroke-width="2.5" stroke-dasharray="5 4"/>
+<path d="M32 46 H293" fill="none" stroke="#147b53" stroke-width="4" stroke-linecap="round"/>
+<circle cx="32" cy="46" r="4" fill="#147b53"/><circle cx="293" cy="46" r="4" fill="#147b53"/>
+<text x="162" y="35" font-size="12" font-weight="700" fill="#147b53" text-anchor="middle">Vendita a premio (ipotetica)</text>
+<text x="162" y="86" font-size="11.5" font-weight="650" fill="#51645e" text-anchor="middle">Capitale nominale residuo</text>
 <text x="302" y="148" font-size="11" fill="#51645e" text-anchor="end">Tempo →</text>
 </svg>
-<strong class="green">Base contrattuale di riferimento</strong><p style="margin:7px 0 0">Il nominale residuo resta invariato tra i rimborsi. È su questa base che si può proporre un premio o uno sconto.</p>
+<div style="display:flex;align-items:center;gap:8px;font-size:12px;font-weight:650;color:var(--deep);margin:0 0 10px"><span aria-hidden="true" style="width:12px;height:12px;flex-shrink:0;border-radius:3px;background:#b3dfc1;border:1px solid #147b53"></span>Margine potenziale se la vendita a premio copre i costi</div>
+<strong class="green">Base contrattuale di riferimento</strong><p style="margin:7px 0 0">Tra i rimborsi, il nominale offre una base stabile per proporre una vendita a premio. A parità di prezzo di acquisto, premio e costi, il margine della vendita conclusa resta lo stesso indipendentemente dal momento in cui avviene.</p>
 </div>
 <div class="result" style="background:#f4f6f5;border:1px solid var(--line)">
 <div class="eyebrow" style="color:var(--muted)">Azioni, obbligazioni e criptovalute</div><h3 style="margin-top:7px">Prezzo di mercato</h3>
