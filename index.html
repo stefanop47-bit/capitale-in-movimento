@@ -15,7 +15,45 @@
 <button class="method-step" type="button" data-method-step="2" aria-pressed="false"><span class="num">03</span><strong>Rivendi</strong><small>Proponi sul secondario</small></button>
 <button class="method-step" type="button" data-method-step="3" aria-pressed="false"><span class="num">04</span><strong>Reinvesti</strong><small>Avvia un nuovo ciclo</small></button></div>
 <article class="card method-explain" aria-live="polite"><div class="eyebrow" id="methodPhaseLabel">Fase 1 di 4</div><h3 id="methodPhaseTitle">Selezionare prima di acquistare</h3><p id="methodPhaseText">Valuto la società di prestito, il rischio di credito, il tasso, la durata, il prezzo e la liquidità sul secondario. Un rendimento elevato non è sufficiente: considero anche la possibilità di recuperare il capitale.</p><div class="actions" style="margin:15px 0 0"><button class="btn secondary" type="button" id="methodPrev" disabled>Indietro</button><button class="btn" type="button" id="methodNext">Fase successiva →</button></div></article>
-<article class="card" id="valore-nominale" style="margin-top:20px"><div class="eyebrow">Perché i prestiti?</div><h3>Un riferimento nominale per il prezzo di vendita.</h3><p class="lead">La compravendita frequente si può applicare anche ad azioni, obbligazioni e criptovalute. La differenza è il modo in cui si determina il prezzo.</p><div class="grid two"><div class="result"><div class="eyebrow">Azioni, obbligazioni e criptovalute</div><div class="big">1.000 € → 980 €</div><p>Una variazione negativa del prezzo di mercato del 2% riduce il valore di mercato di 20 €. Anche le obbligazioni hanno normalmente un nominale contrattuale, ma la loro quotazione può oscillare.</p></div><div class="result"><div class="eyebrow">Prestiti / Note su Mintos</div><div class="big green">1.000 € nominali</div><p>Il capitale nominale residuo non oscilla automaticamente con le quotazioni: diminuisce con i rimborsi. Un premio dell’1% su 1.000 € residui determina un prezzo proposto di 1.010 €.</p></div></div><h3 style="margin-top:20px">Prova a cambiare il prezzo</h3><div class="sim"><div class="controls"><label for="nominalMarketChange">Variazione del prezzo di mercato: <strong id="nominalChangeLabel">−2,0%</strong></label><input id="nominalMarketChange" type="range" min="-10" max="10" step=".5" value="-2"><label for="nominalPremium">Premio o sconto proposto sulle Note: <strong id="nominalPremiumLabel">+1,0%</strong></label><input id="nominalPremium" type="range" min="-10" max="5" step=".5" value="1"></div><div aria-live="polite"><div class="grid two"><div class="result"><small>Valore di mercato ipotetico</small><div class="big" id="nominalMarketValue">980 €</div></div><div class="result"><small>Nominale residuo delle Note</small><div class="big">1.000 €</div></div></div><p style="margin-top:12px">Prezzo proposto per le Note: <strong id="nominalOffer">1.010 €</strong><br>Margine in caso di vendita dopo la commissione storica dello 0,85%: <strong id="nominalProfit" class="green">+1,415 €</strong>.</p></div></div><p style="margin-top:16px"><strong>Il nominale è una base di calcolo, non una garanzia di recupero.</strong> La vendita avviene soltanto se un altro investitore accetta il prezzo. Rischio di credito, liquidità, ritardi e insolvenze possono richiedere sconti o causare perdite. La stabilità del nominale non significa stabilità del valore economico o minore rischio rispetto agli altri strumenti.</p><p class="muted">Esempio ipotetico in euro, con acquisto alla pari, senza rimborsi intermedi, interessi o imposte.</p></article>
+<article class="card" id="valore-nominale" style="margin-top:20px;scroll-margin-top:100px">
+<div class="eyebrow">Perché i prestiti?</div>
+<h3 style="font-size:clamp(23px,3vw,30px);letter-spacing:-.03em">Una base nominale stabile. Un prezzo di mercato variabile.</h3>
+<p>Per una strategia basata su piccoli margini di compravendita, è utile avere un riferimento contrattuale sul quale impostare il prezzo di vendita.</p>
+<div class="grid two" style="margin-top:20px">
+<div class="result" style="background:#eff7f1;border:1px solid #d5e6da">
+<div class="eyebrow">Prestiti / Note su Mintos</div><h3 style="margin-top:7px">Capitale nominale residuo</h3>
+<svg viewBox="0 0 320 158" role="img" aria-label="Grafico schematico del capitale nominale residuo: linea orizzontale tra un rimborso e l'altro">
+<title>Nominale residuo costante in assenza di rimborsi</title>
+<path d="M22 18 V128 H303" stroke="#a1b5a8" stroke-width="1.5" fill="none"/>
+<path d="M22 42 H303 M22 82 H303" stroke="#d3e2d7" stroke-width="1" stroke-dasharray="4 5"/>
+<path d="M32 68 H293" fill="none" stroke="#147b53" stroke-width="4" stroke-linecap="round"/>
+<circle cx="32" cy="68" r="4" fill="#147b53"/><circle cx="293" cy="68" r="4" fill="#147b53"/>
+<text x="162" y="55" font-size="12" font-weight="700" fill="#147b53" text-anchor="middle">Riferimento nominale</text>
+<text x="302" y="148" font-size="11" fill="#51645e" text-anchor="end">Tempo →</text>
+</svg>
+<strong class="green">Base contrattuale di riferimento</strong><p style="margin:7px 0 0">Il nominale residuo resta invariato tra i rimborsi. È su questa base che si può proporre un premio o uno sconto.</p>
+</div>
+<div class="result" style="background:#f4f6f5;border:1px solid var(--line)">
+<div class="eyebrow" style="color:var(--muted)">Azioni, obbligazioni e criptovalute</div><h3 style="margin-top:7px">Prezzo di mercato</h3>
+<svg viewBox="0 0 320 158" role="img" aria-label="Grafico schematico del prezzo di mercato che sale e scende nel tempo">
+<title>Prezzo di mercato variabile</title>
+<path d="M22 18 V128 H303" stroke="#a1b5a8" stroke-width="1.5" fill="none"/>
+<path d="M22 42 H303 M22 82 H303" stroke="#dce7e1" stroke-width="1" stroke-dasharray="4 5"/>
+<path d="M32 68 L56 48 L81 87 L106 99 L133 53 L158 71 L183 31 L209 54 L235 91 L262 63 L293 78" stroke="#687e89" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="32" cy="68" r="4" fill="#687e89"/><circle cx="293" cy="78" r="4" fill="#687e89"/>
+<text x="302" y="148" font-size="11" fill="#51645e" text-anchor="end">Tempo →</text>
+</svg>
+<strong>Quotazione variabile</strong><p style="margin:7px 0 0">Il prezzo di mercato può salire o scendere anche durante una breve attesa, incidendo sul margine della compravendita.</p>
+</div>
+</div>
+<p class="muted" style="margin-top:9px">Grafici puramente illustrativi: confrontano il nominale dei prestiti con le quotazioni degli altri strumenti, non i loro rendimenti o rischi.</p>
+<div class="grid" style="margin-top:20px">
+<div style="border-top:3px solid var(--green);padding-top:12px"><h3>Prestiti / Note</h3><p>Il capitale residuo è il riferimento per impostare il premio o lo sconto di vendita.</p></div>
+<div style="border-top:3px solid #a1b5a8;padding-top:12px"><h3>Azioni e cripto</h3><p>Il prezzo di scambio è determinato dal mercato e può variare in ogni momento.</p></div>
+<div style="border-top:3px solid #a1b5a8;padding-top:12px"><h3>Obbligazioni</h3><p>Hanno generalmente un nominale fisso, ma il prezzo di mercato al quale si possono vendere è variabile.</p></div>
+</div>
+<div style="border-top:1px solid var(--line);padding-top:16px;margin-top:8px"><h3 class="green">Perché questa distinzione conta per il metodo?</h3><p>Il nominale residuo delle Note permette di impostare direttamente un piccolo premio rispetto al capitale da rimborsare. È il punto di partenza dell'operazione, non una garanzia di vendita.</p><p class="muted" style="margin-bottom:0">Anche il prezzo effettivo delle Note sul secondario può variare: domanda, rischio di credito, ritardi e insolvenze possono richiedere sconti o causare perdite. La stabilità del nominale non equivale a stabilità del valore economico.</p></div>
+</article>
 <article class="card" id="mini-quiz" style="margin-top:20px"><div class="eyebrow">Mini quiz · 3 domande</div><h3>Quanto vale il tempo del tuo capitale?</h3><p>Scopri perché anche un piccolo margine può avere un rendimento annualizzato elevato.</p>
 <div id="quizProgress" class="muted" aria-live="polite">Domanda 1 di 3</div><div class="bar" aria-hidden="true"><span id="quizBar" style="width:33.333%"></span></div>
 <div class="quiz-panel"><h3 id="quizQuestion">Investi 1.000 € al 10% annuo. Quanto guadagni dopo un anno?</h3><div id="quizChoices" role="group" aria-label="Risposte"><button type="button" class="quiz-answer" data-answer="0">10 €</button><button type="button" class="quiz-answer" data-answer="1">100 €</button><button type="button" class="quiz-answer" data-answer="2">1.000 €</button></div><div id="quizFeedback" aria-live="polite" class="quiz-feedback" hidden></div><div class="actions" style="margin:15px 0 0"><button type="button" class="btn secondary" id="quizReset">Ricomincia</button><button type="button" class="btn" id="quizNext" disabled>Prossima domanda →</button></div></div>
@@ -87,6 +125,4 @@ const pct=n=>new Intl.NumberFormat('it-IT',{minimumFractionDigits:2,maximumFract
 function updateDays(){const days=Math.max(1,Math.min(365,Math.round(Number($('quizDays').value)||1))),r=.001415;$('quizAnnual').textContent=pct(Math.expm1(Math.log1p(r)*365/days)*100);$('quizSimple').textContent=pct(r*365/days*100);$('quizTimeText').textContent='Una vendita conclusa in '+days+(days===1?' giorno.':' giorni.');document.querySelectorAll('[data-quiz-days]').forEach(b=>b.classList.toggle('active',Number(b.dataset.quizDays)===days));}
 $('quizDays').addEventListener('input',updateDays);document.querySelectorAll('[data-quiz-days]').forEach(b=>b.addEventListener('click',()=>{$('quizDays').value=b.dataset.quizDays;updateDays();}));updateDays();
 })();
-</script><script>
-(function(){const $=id=>document.getElementById(id);const eur=n=>new Intl.NumberFormat('it-IT',{minimumFractionDigits:2,maximumFractionDigits:3}).format(n)+' €';const pct=n=>(n<0?'−':n>0?'+':'')+Math.abs(n).toLocaleString('it-IT',{minimumFractionDigits:1,maximumFractionDigits:1})+'%';function update(){const m=Number($('nominalMarketChange').value),p=Number($('nominalPremium').value),offer=1000*(1+p/100),profit=offer*(1-.0085)-1000;$('nominalChangeLabel').textContent=pct(m);$('nominalPremiumLabel').textContent=pct(p);$('nominalMarketValue').textContent=eur(1000*(1+m/100));$('nominalOffer').textContent=eur(offer);$('nominalProfit').textContent=(profit<0?'−':profit>0?'+':'')+eur(Math.abs(profit));$('nominalProfit').classList.toggle('green',profit>=0);$('nominalProfit').classList.toggle('red',profit<0);}['nominalMarketChange','nominalPremium'].forEach(id=>$(id).addEventListener('input',update));update();})();
 </script></body></html>
