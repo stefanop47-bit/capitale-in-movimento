@@ -32,4 +32,5 @@ function answer(i){
 next.addEventListener('click',()=>{if(!answered)return;if(index<questions.length-1){index++;render(true);}else{$('quizSummary').hidden=false;$('quizScore').textContent=score+'/'+questions.length;$('quizProgress').textContent='Quiz completato · '+score+'/'+questions.length+' risposte corrette';next.disabled=true;$('quizSummary').scrollIntoView({block:'nearest',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}});
 $('quizReset').addEventListener('click',()=>{index=0;score=0;render(true);});render();
 })();
-</script></body></html>
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6903623f47114a90831d632c167cbf2f"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
