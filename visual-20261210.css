@@ -165,3 +165,6 @@ body[data-cim-page] main :is(.grid,.sim,.dd-report-grid,.rs-two,.rs-day-layout)>
 .cim-consent-panel button:hover{background:#e8f4ec}
 .cim-consent-panel button:focus-visible{outline:2px solid #147b53;outline-offset:2px}
 .cim-consent-panel .cim-consent-more{font-size:13px;margin:0}
+
+/* Privacy notice navigation and treatment summaries */
+.cim-privacy-index{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.cim-privacy-index a{border:1px solid #c8ded1;background:#edf5ee;color:#164d3a;padding:9px 12px;border-radius:8px;font-size:14px;font-weight:650;text-decoration:none}.legal-main section[id]{scroll-margin-top:24px}.cim-privacy-facts{margin:18px 0;padding:0}.cim-privacy-facts dt{font-weight:750;color:#164d3a;margin:15px 0 4px}.cim-privacy-facts dd{margin:0;padding:0 0 12px;border-bottom:1px solid #dce7e1;font-size:15px;line-height:1.6}.cim-privacy-facts dd:last-child{border-bottom:0}
