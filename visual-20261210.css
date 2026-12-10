@@ -153,3 +153,15 @@ body[data-cim-page] main :is(.grid,.sim,.dd-report-grid,.rs-two,.rs-day-layout)>
 
 /* Privacy: locally hosted open fonts; no external font requests. */
 .cim-legal-links{font-size:13px;margin:12px auto;max-width:1120px;padding:0 16px;line-height:1.6}.cim-legal-links a{color:inherit;text-decoration:underline;text-underline-offset:3px}.cim-legal-links a:focus-visible{outline:2px solid #147b53}.legal-main{max-width:880px;margin:0 auto;padding:24px 18px 48px}.legal-main h1{font-size:clamp(34px,6vw,52px);margin:18px 0}.legal-main h2{font-size:clamp(21px,4vw,27px);margin-top:0}.legal-main .card{padding:24px;margin:16px 0}.legal-main p,.legal-main li{line-height:1.7}.legal-main a{overflow-wrap:anywhere}.legal-status{border:1px solid #e6d3ac;background:#fff6e3;border-radius:12px;padding:16px;color:#66491f}.legal-main .eyebrow{color:#147b53;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.1em}.legal-main .card ul{padding-left:22px}.legal-main .card li{margin:6px 0}
+
+/* Privacy preferences — equal controls, no consent wall */
+.cim-privacy-control{white-space:normal}
+.cim-consent-panel{position:fixed;z-index:90;bottom:16px;left:16px;right:16px;max-width:620px;margin:0 auto;background:#fff;color:#142c28;border:1px solid #bdd8c7;border-radius:16px;padding:22px;box-shadow:0 12px 48px #163c2933;max-height:calc(100vh - 32px);overflow:auto;font-family:var(--cim-body,system-ui)}
+.cim-consent-panel h2{font-size:23px;margin:0 44px 10px 0;line-height:1.2;color:#163d34}
+.cim-consent-panel p{font-size:14px;line-height:1.55;margin:0 0 10px}
+.cim-consent-actions{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.cim-consent-actions button{flex:1 1 190px;min-height:44px;background:white;color:#164d3a;border:1px solid #164d3a;border-radius:9px;padding:10px;font:inherit;font-weight:700;cursor:pointer}
+.cim-consent-close{position:absolute;top:10px;right:10px;width:44px;height:44px;background:white;color:#164d3a;border:1px solid #c9ded1;border-radius:8px;font-size:26px;cursor:pointer}
+.cim-consent-panel button:hover{background:#e8f4ec}
+.cim-consent-panel button:focus-visible{outline:2px solid #147b53;outline-offset:2px}
+.cim-consent-panel .cim-consent-more{font-size:13px;margin:0}
