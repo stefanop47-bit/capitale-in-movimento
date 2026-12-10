@@ -5,5 +5,8 @@
     "directory": ".",
     "html_handling": "auto-trailing-slash"
   },
-  "workers_dev": true
+  "workers_dev": true,
+  "observability": {
+    "enabled": false
+  }
 }
