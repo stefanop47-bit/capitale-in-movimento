@@ -1,0 +1,11 @@
+CAPITALE IN MOVIMENTO — Open Data
+Rilevazione: 10 dicembre 2026. Ultima giornata completa: 9 dicembre 2026.
+
+I CSV sono estratti dai prospetti di analisi presenti nella pagina Dati e report, non estratti originali certificati da Mintos. Formato UTF-8 con BOM, delimitatore ;, decimale punto. Importare in Excel con impostazioni locali appropriate.
+
+movimenti_aggregati_annuali.csv: anno, valuta, categoria, saldo algebrico degli importi contabilizzati, numero di movimenti nel prospetto. I movimenti includono capitale, interessi, premi/sconti, commissioni, imposte e altri trasferimenti; non sono compravendite indipendenti.
+risultati_mensili_2026.csv: componenti economiche registrate, depositi e prelievi, pagamenti in arrivo e liquidità finale; liquidità non significa valore di portafoglio. Dicembre parziale.
+esposizione_societa.csv: capitale nominale residuo per società e quota (frazione), non prezzo di mercato.
+confronto_2_percento.csv: periodo, date, giorni, saldo componenti contabilizzate, media giornaliera, tasso lordo, capitale equivalente. Formula: saldo / giorni * 365 / 0.02. Rischi, garanzie e fiscalità differenti. Non è una previsione né un'offerta.
+
+Limiti: lo XIRR usa flussi datati e valore finale dell'intero conto; il saldo delle componenti registrate non coincide necessariamente con il guadagno complessivo. Non sono pubblicate valorizzazioni storiche del conto. Dati personali finanziari, non consulenza. Nessuna garanzia di completezza di eventuali estratti mancanti.
