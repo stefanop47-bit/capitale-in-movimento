@@ -1,0 +1,78 @@
+/* Capitale in movimento — sistema visivo, 10 dicembre 2026 */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+body[data-cim-page]{
+ --cim-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+ --cim-display:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
+ --home-display:var(--cim-display);--display:var(--cim-display);
+ --cim-accent:#147b53;--cim-pale:#e3f2e7;--cim-rgb:20,123,83;
+ font-family:var(--cim-body);font-size:16px;line-height:1.62;
+ background-color:#f5f8f6;
+ background-image:radial-gradient(ellipse at 92% 8%,rgba(var(--cim-rgb),.10),transparent 40%),radial-gradient(ellipse at 0% 50%,rgba(var(--cim-rgb),.045),transparent 50%);
+ background-repeat:no-repeat;
+}
+body[data-cim-page="metodo"]{--cim-accent:#087c64;--cim-pale:#e0f3eb;--cim-rgb:8,124,100}
+body[data-cim-page="quiz"]{--cim-accent:#52751c;--cim-pale:#eef5d9;--cim-rgb:82,117,28}
+body[data-cim-page="risultati"]{--cim-accent:#106d55;--cim-pale:#e0f1e7;--cim-rgb:16,109,85}
+body[data-cim-page="simulatori"]{--cim-accent:#206b81;--cim-pale:#e3f2f5;--cim-rgb:32,107,129}
+body[data-cim-page="conto"]{--cim-accent:#3b617e;--cim-pale:#e7eff5;--cim-rgb:59,97,126}
+body[data-cim-page="compensi"]{--cim-accent:#52751c;--cim-pale:#edf4df;--cim-rgb:82,117,28}
+body[data-cim-page="tasse"]{--cim-accent:#63568a;--cim-pale:#efebf7;--cim-rgb:99,86,138}
+body[data-cim-page="rischi"],body[data-cim-page="approfondimento-rischi"]{--cim-accent:#8c6028;--cim-pale:#f8eedf;--cim-rgb:140,96,40}
+body[data-cim-page="dati"]{--cim-accent:#38636a;--cim-pale:#e5eff0;--cim-rgb:56,99,106}
+body[data-cim-page] h1,body[data-cim-page] h2,body[data-cim-page] h3,body[data-cim-page] .big,body[data-cim-page] .number,body[data-cim-page] .brand,body[data-cim-page] .quick-copy strong{font-family:var(--cim-display);font-weight:650;font-optical-sizing:auto}
+body[data-cim-page] h1{letter-spacing:-.043em;line-height:1.05;font-weight:700}
+body[data-cim-page] h2{letter-spacing:-.035em;line-height:1.13;font-weight:650}
+body[data-cim-page] h3{letter-spacing:-.023em;line-height:1.25}
+body[data-cim-page] .big,body[data-cim-page] .number{font-weight:700;letter-spacing:-.045em;line-height:1.12;font-variant-numeric:tabular-nums}
+body[data-cim-page] .brand{font-weight:700;letter-spacing:-.035em}
+body[data-cim-page] :is(button,input,select,textarea,.btn,.quiz-answer,.pills button){font-family:var(--cim-body)}
+body[data-cim-page] .lead{font-size:clamp(17px,1.9vw,20px);line-height:1.55}
+body[data-cim-page] header{background:rgba(255,255,255,.97);box-shadow:0 4px 22px #143f2710}
+body[data-cim-page] .site-nav .site-links a{font-size:13px;font-weight:700;transition:background .18s,color .18s}
+body[data-cim-page] .site-nav .site-links a[aria-current="page"]{background:var(--cim-pale);color:var(--cim-accent);box-shadow:inset 0 -2px 0 var(--cim-accent)}
+body[data-cim-page] .eyebrow{font-family:var(--cim-body);font-weight:800;letter-spacing:.105em;font-size:12px}
+body[data-cim-page] main section> .eyebrow,body[data-cim-page] .home-intro> .eyebrow{display:table;background:var(--cim-pale);color:var(--cim-accent);padding:7px 12px;border-radius:7px;line-height:1.4;margin-bottom:13px;max-width:100%}
+body[data-cim-page] main section>h2,body[data-cim-page] main section>h1{color:#163d34}
+body[data-cim-page] main.site-page>section>h2{font-size:clamp(34px,5.1vw,56px);max-width:900px}
+body[data-cim-page] main.site-page>section>h2,body[data-cim-page="compensi"] main>section:not(.hero)>h2{padding-bottom:18px;border-bottom:1px solid rgba(var(--cim-rgb),.17);position:relative}
+body[data-cim-page] main.site-page>section>h2::after,body[data-cim-page="compensi"] main>section:not(.hero)>h2::after{content:"";position:absolute;left:0;bottom:-1px;width:62px;height:4px;border-radius:3px;background:var(--cim-accent)}
+body[data-cim-page] .card{border-color:rgba(var(--cim-rgb),.17);border-radius:20px;box-shadow:0 8px 26px rgba(27,62,47,.045)}
+body[data-cim-page] .card>h3:first-child{margin-bottom:12px}
+body[data-cim-page] .card> .eyebrow{color:var(--cim-accent)}
+body[data-cim-page] main .grid>article.card:not(.security){border-top:3px solid rgba(var(--cim-rgb),.40)}
+body[data-cim-page] .tablewrap{border-radius:12px}
+body[data-cim-page] th{font-weight:750}
+body[data-cim-page] td,body[data-cim-page] th{font-variant-numeric:tabular-nums}
+body[data-cim-page] tbody tr:hover{background-color:rgba(var(--cim-rgb),.04)}
+body[data-cim-page] .btn{font-weight:750;transition:transform .18s,box-shadow .18s,background .18s}
+body[data-cim-page] .btn:hover{transform:translateY(-2px);box-shadow:0 7px 18px rgba(6,79,59,.13)}
+body[data-cim-page] :is(a,button,input,select,textarea):focus-visible{outline:3px solid var(--cim-accent);outline-offset:3px}
+body[data-cim-page] .hero-card{background-image:radial-gradient(ellipse at 95% 0%,#24836555,transparent 58%),repeating-radial-gradient(circle at 105% -5%,transparent 0 29px,#ffffff0b 30px 31px,transparent 32px 55px);box-shadow:0 16px 35px #064f3b18}
+body[data-cim-page="index"] .home-intro h1{font-size:clamp(37px,5vw,68px);font-weight:700;line-height:1.01}
+body[data-cim-page="index"] .home-intro .headline-accent{color:#147b53}
+body[data-cim-page="index"] .home-short .quick-start{background:linear-gradient(112deg,#ddf7b0,#c7e9a1);border-color:#b4d88b;box-shadow:0 8px 20px #437e2519}
+body[data-cim-page="index"] .home-short .home-directory .home-tile h3{font-size:clamp(18px,2vw,24px)}
+body[data-cim-page="index"] .home-short .home-directory .home-tile p{line-height:1.5}
+body[data-cim-page="index"] .home-tile:nth-child(3){border-top:3px solid #147b53}
+body[data-cim-page="index"] .home-tile:nth-child(4){border-top:3px solid #206b81}
+body[data-cim-page="index"] .home-tile:nth-child(5){border-top:3px solid #3b617e}
+body[data-cim-page="index"] .home-tile:nth-child(6){border-top:3px solid #72963b}
+body[data-cim-page="index"] .home-tile:nth-child(7){border-top:3px solid #63568a}
+body[data-cim-page="index"] .home-tile:nth-child(8){border-top:3px solid #a87b3c}
+body[data-cim-page="index"] .home-tile:nth-child(9){border-top:3px solid #38636a}
+body[data-cim-page="metodo"] .method-intro-flow>div{background:linear-gradient(135deg,#e1f4eb,#f3faf6);border-color:#c8e3d4}
+body[data-cim-page="simulatori"] .sim .result{border:1px solid #cce2e7;background:linear-gradient(135deg,#e9f5f5,#f4f9fa)}
+body[data-cim-page="simulatori"] #mensile{scroll-margin-top:110px}
+body[data-cim-page="risultati"] #movementCount{color:#064f3b}
+body[data-cim-page="risultati"] #risultati>article.card:first-of-type{background:linear-gradient(115deg,#edf7ef 0,#fff 72%);border-left:4px solid #147b53}
+body[data-cim-page="quiz"] .quiz-feature,body[data-cim-page="metodo"] .quiz-feature{border:1px solid #bdd59b;box-shadow:0 10px 24px #52751c0c}
+body[data-cim-page="tasse"] .result{border:1px solid #dfd7ee}
+body[data-cim-page="rischi"] main.site-page>section>h2,body[data-cim-page="approfondimento-rischi"] main section>h1{color:#634b2e}
+body[data-cim-page="scopri"] .hero h1{color:white}
+body[data-cim-page="scopri"] .hero .eyebrow,body[data-cim-page="scopri"] .proof-main .eyebrow{color:#d8f4a8}
+body[data-cim-page="scopri"] .orb{animation-iteration-count:1;animation-duration:12s}
+body[data-cim-page="scopri"] .step,body[data-cim-page="scopri"] .stat{box-shadow:0 6px 20px #064f3b0a}
+@keyframes cim-heading-enter{from{transform:translateY(7px)}to{transform:translateY(0)}}
+@media(prefers-reduced-motion:no-preference){body[data-cim-page]:not([data-cim-page="index"]) main>section:first-of-type>h1,body[data-cim-page]:not([data-cim-page="index"]) main>section:first-of-type>h2{animation:cim-heading-enter .45s ease-out both}}
+@media(max-width:730px){body[data-cim-page] .site-nav .site-links a{font-size:12px}body[data-cim-page] main.site-page>section>h2{font-size:clamp(30px,7vw,42px)}body[data-cim-page] .card{border-radius:16px}body[data-cim-page="index"] .home-intro h1{font-size:clamp(34px,8.5vw,48px)}body[data-cim-page="index"] .home-short .home-directory .home-tile h3{font-size:19px}}
+@media(prefers-reduced-motion:reduce){body[data-cim-page] *,body[data-cim-page] *::before,body[data-cim-page] *::after{scroll-behavior:auto}body[data-cim-page] .btn{transition:none}body[data-cim-page] .btn:hover{transform:none}}
