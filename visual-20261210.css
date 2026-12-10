@@ -1,8 +1,12 @@
+@font-face{font-family:"DM Sans";src:url("fonts/dm-sans.ttf") format("truetype");font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:"Outfit";src:url("fonts/outfit.ttf") format("truetype");font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:"Manrope";src:url("fonts/manrope.ttf") format("truetype");font-style:normal;font-weight:200 800;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("fonts/space-grotesk.ttf") format("truetype");font-style:normal;font-weight:300 700;font-display:swap}
 /* Capitale in movimento — sistema visivo, 10 dicembre 2026 */
 
 body[data-cim-page]{
- --cim-body:system-ui,-apple-system,"Segoe UI",sans-serif;
- --cim-display:system-ui,-apple-system,"Segoe UI",sans-serif;
+ --cim-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+ --cim-display:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
  --home-display:var(--cim-display);--display:var(--cim-display);
  --cim-accent:#147b53;--cim-pale:#e3f2e7;--cim-rgb:20,123,83;
  font-family:var(--cim-body);font-size:16px;line-height:1.62;
@@ -147,5 +151,5 @@ body[data-cim-page] main :is(.grid,.sim,.dd-report-grid,.rs-two,.rs-day-layout)>
  body[data-cim-page] *,body[data-cim-page] *::before,body[data-cim-page] *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 
-/* Privacy: only locally available system fonts; no external font requests. */
+/* Privacy: locally hosted open fonts; no external font requests. */
 .cim-legal-links{font-size:13px;margin:12px auto;max-width:1120px;padding:0 16px;line-height:1.6}.cim-legal-links a{color:inherit;text-decoration:underline;text-underline-offset:3px}.cim-legal-links a:focus-visible{outline:2px solid #147b53}.legal-main{max-width:880px;margin:0 auto;padding:24px 18px 48px}.legal-main h1{font-size:clamp(34px,6vw,52px);margin:18px 0}.legal-main h2{font-size:clamp(21px,4vw,27px);margin-top:0}.legal-main .card{padding:24px;margin:16px 0}.legal-main p,.legal-main li{line-height:1.7}.legal-main a{overflow-wrap:anywhere}.legal-status{border:1px solid #e6d3ac;background:#fff6e3;border-radius:12px;padding:16px;color:#66491f}.legal-main .eyebrow{color:#147b53;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.1em}.legal-main .card ul{padding-left:22px}.legal-main .card li{margin:6px 0}
