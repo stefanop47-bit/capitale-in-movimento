@@ -6,3 +6,6 @@
 /.assetsignore
 
 /PRIVACY-SETUP.md
+
+/data/
+/scripts/
