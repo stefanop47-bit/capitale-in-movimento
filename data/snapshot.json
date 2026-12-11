@@ -452,7 +452,7 @@
       },
       "dailyPartial": null,
       "status": "latest-unreconciled",
-      "sourceNote": "Valore comunicato dal gestore e export del 12 dicembre. Estratto riferito all’11 dicembre fino alle 23:49:19; 174 nuovi ID rispetto all’estratto precedente, saldo verificato. Nessun movimento esterno. Riepiloghi per prodotto e report completi precedenti conservati. I periodi a 7 e 30 giorni terminano il 10 dicembre in assenza dei dati giornalieri necessari per ricalcolarli.",
+      "sourceNote": "Export creato il 12 dicembre alle 00:04:18 UTC+2 (11 dicembre ore 23:04:18 italiane). Giornata dell’11 dicembre chiusa secondo il calendario Mintos; ultimo movimento alle 23:49:19. Valore conto comunicato dal gestore. Riepiloghi per prodotto precedenti; periodi 7 e 30 giorni ancora fino al 10 dicembre, con data esplicita.",
       "dailyResults": [
         {
           "date": "2026-12-07",
@@ -539,7 +539,9 @@
             "net": 2963.3454965544292
           }
         ]
-      }
+      },
+      "statementCreated": "2026-12-12T00:04:18+02:00",
+      "completeThrough": "2026-12-11"
     }
   },
   "reports": [
