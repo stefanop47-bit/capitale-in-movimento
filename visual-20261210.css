@@ -171,3 +171,6 @@ body[data-cim-page] main :is(.grid,.sim,.dd-report-grid,.rs-two,.rs-day-layout)>
 
 /* Documented data verification */
 body[data-cim-page="dati"] .cim-audit-card{margin:16px 0;padding:clamp(16px,3vw,24px)}body[data-cim-page="dati"] .cim-audit-card h3{margin-bottom:14px}body[data-cim-page="dati"] .cim-audit-card .tablewrap td:first-child,body[data-cim-page="dati"] .cim-audit-card .tablewrap th:first-child{text-align:left;white-space:normal;min-width:175px}body[data-cim-page="dati"] .cim-audit-card .tablewrap td:last-child,body[data-cim-page="dati"] .cim-audit-card .tablewrap th:last-child{text-align:left;white-space:normal;min-width:150px}body[data-cim-page="dati"] .cim-audit-card .dd-caption{margin-top:12px}
+
+/* Discrete, readable editorial disclosure without a warning box. */
+body[data-cim-page] .cim-editorial-disclosure a{color:inherit;text-decoration:underline;text-underline-offset:2px;font-weight:500}body[data-cim-page] .cim-editorial-disclosure a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
