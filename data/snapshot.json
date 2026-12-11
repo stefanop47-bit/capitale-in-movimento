@@ -309,6 +309,158 @@
       "loanPending": 42.08,
       "loanNominal": 12734.5,
       "loanPrincipal": 12490.111343839562
+    },
+    "intraday": {
+      "date": "2026-12-11",
+      "statementThrough": "2026-12-11 23:31:42",
+      "value": 17940.19,
+      "net": 12764.721418353762,
+      "xirr": 17.58208634878412,
+      "previousValue": 17943.14,
+      "cash": 351.15106947106,
+      "previousCash": 9.9241239735801,
+      "newMovements": 2310,
+      "statementRows": 2314,
+      "movementsTotal": 972912,
+      "positions": 5450,
+      "volume": 239256.17780067993,
+      "manual": 98.55045871559633,
+      "positionDetails": {
+        "open": 2442,
+        "closed": 3008,
+        "openPending": 58.906119916496124,
+        "closedPending": 240.20129066149542,
+        "medianClosedDays": 109
+      },
+      "annualVolume": [
+        [
+          "2024*",
+          13616.24083737317
+        ],
+        [
+          "2025",
+          44198.09224405177
+        ],
+        [
+          "2026*",
+          181441.844719255
+        ]
+      ],
+      "loanExposure": {
+        "date": "2026-12-11",
+        "companies": [
+          {
+            "name": "Luma Finans",
+            "capital": 2508.4900000000007
+          },
+          {
+            "name": "ESTO",
+            "capital": 1644.5610732048028
+          },
+          {
+            "name": "Imagina Leasing",
+            "capital": 1533.1800396433034
+          },
+          {
+            "name": "Evergreen Finance",
+            "capital": 1235.460307664993
+          },
+          {
+            "name": "Credifiel",
+            "capital": 1042.7608582918688
+          },
+          {
+            "name": "Sun Finance",
+            "capital": 936.5214785666066
+          },
+          {
+            "name": "ID Finance",
+            "capital": 866.2403544063566
+          },
+          {
+            "name": "DelfinGroup",
+            "capital": 689.6593409541304
+          },
+          {
+            "name": "MK Kredit",
+            "capital": 513.191790038166
+          },
+          {
+            "name": "Financiería Mexi",
+            "capital": 319.55607403192687
+          },
+          {
+            "name": "Dinerito",
+            "capital": 181.7269074015236
+          },
+          {
+            "name": "Vivalia",
+            "capital": 149.78339586550274
+          },
+          {
+            "name": "Watu Credit",
+            "capital": 149.08475754857378
+          },
+          {
+            "name": "Hoovi Group",
+            "capital": 145.05
+          },
+          {
+            "name": "Creditstar",
+            "capital": 81.77135676033116
+          },
+          {
+            "name": "Credius",
+            "capital": 48.26506094765715
+          },
+          {
+            "name": "RestockTech Group",
+            "capital": 24.541494048542823
+          },
+          {
+            "name": "Iute Group",
+            "capital": 18.96482509405735
+          },
+          {
+            "name": "Pinjam Yuk",
+            "capital": 10.01
+          },
+          {
+            "name": "Mozipo Group",
+            "capital": 9.585740482926674
+          },
+          {
+            "name": "BB Finance",
+            "capital": 8.73879481380284
+          },
+          {
+            "name": "CashCredit",
+            "capital": 7.465333210768667
+          },
+          {
+            "name": "Hipocredit",
+            "capital": 1.98973825537807
+          },
+          {
+            "name": "Jet Finance",
+            "capital": 0.6449802920500786
+          }
+        ],
+        "total": 12127.24370152327,
+        "countries": 16,
+        "source": "Export Investments dell’11 dicembre 2026, rilevazione successiva"
+      },
+      "dailyPartial": {
+        "date": "2026-12-11",
+        "interest": 1.9584784216460767,
+        "premiums": 8.379336539469652,
+        "fees": -7.193660419134675,
+        "withholding": -0.09792392108229116,
+        "movements": 2314,
+        "net": 3.046230620898763
+      },
+      "status": "intraday-unreconciled",
+      "sourceNote": "Valore del conto comunicato dal gestore; estratto giornaliero e due export prestiti. Saldi riepilogativi per prodotto e rendimento dichiarato da Mintos non forniti. Riconciliazione e report completi precedenti conservati separatamente. La giornata corrente non è completa."
     }
   },
   "reports": [
