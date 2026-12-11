@@ -14,8 +14,8 @@ const $=id=>document.getElementById(id);
 /* Build question 5 from the same complete-day snapshot as the homepage. */
 function dailyDepositQuestion(fallback){
  const data=window.CIM_PORTFOLIO;
- const last=data?.history?.slice().sort((a,b)=>a.date.localeCompare(b.date)).at(-1);
- const daily=(data?.dailyResults||[]).filter(d=>Number.isFinite(d.net)&&typeof d.date==='string'&&(!last||d.date<last.date)).slice().sort((a,b)=>a.date.localeCompare(b.date));
+ const last=data?.intraday||data?.history?.slice().sort((a,b)=>a.date.localeCompare(b.date)).at(-1);
+ const daily=(data?.intraday?.dailyResults||data?.dailyResults||[]).filter(d=>Number.isFinite(d.net)&&typeof d.date==='string'&&(!last||d.date<last.date)).slice().sort((a,b)=>a.date.localeCompare(b.date));
  const d=daily.at(-1);
  if(!d)return {...fallback,q:'Esempio ipotetico (dato giornaliero non disponibile): '+fallback.q};
  const date=new Date(d.date+'T12:00:00').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'});

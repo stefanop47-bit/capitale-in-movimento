@@ -311,25 +311,25 @@
       "loanPrincipal": 12490.111343839562
     },
     "intraday": {
-      "date": "2026-12-11",
-      "statementThrough": "2026-12-11 23:31:42",
-      "value": 17940.19,
+      "date": "2026-12-12",
+      "statementThrough": "2026-12-11 23:49:19",
+      "value": 17933.25,
       "net": 12764.721418353762,
-      "xirr": 17.58208634878412,
-      "previousValue": 17943.14,
-      "cash": 351.15106947106,
-      "previousCash": 9.9241239735801,
-      "newMovements": 2310,
-      "statementRows": 2314,
-      "movementsTotal": 972912,
-      "positions": 5450,
-      "volume": 239256.17780067993,
-      "manual": 98.55045871559633,
+      "xirr": 17.534351556757056,
+      "previousValue": 17940.19,
+      "cash": 0.0036551529047661,
+      "previousCash": 351.15106947106,
+      "newMovements": 2484,
+      "statementRows": 2488,
+      "movementsTotal": 973086,
+      "positions": 5454,
+      "volume": 239639.5478006799,
+      "manual": 98.55152181884856,
       "positionDetails": {
-        "open": 2442,
-        "closed": 3008,
-        "openPending": 58.906119916496124,
-        "closedPending": 240.20129066149542,
+        "open": 2445,
+        "closed": 3009,
+        "openPending": 59.34455502742152,
+        "closedPending": 240.06397331727112,
         "medianClosedDays": 109
       },
       "annualVolume": [
@@ -343,11 +343,11 @@
         ],
         [
           "2026*",
-          181441.844719255
+          181825.21471925496
         ]
       ],
       "loanExposure": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "companies": [
           {
             "name": "Luma Finans",
@@ -358,16 +358,16 @@
             "capital": 1644.5610732048028
           },
           {
+            "name": "Evergreen Finance",
+            "capital": 1604.55722198162
+          },
+          {
             "name": "Imagina Leasing",
             "capital": 1533.1800396433034
           },
           {
-            "name": "Evergreen Finance",
-            "capital": 1235.460307664993
-          },
-          {
             "name": "Credifiel",
-            "capital": 1042.7608582918688
+            "capital": 1038.012109276448
           },
           {
             "name": "Sun Finance",
@@ -379,7 +379,7 @@
           },
           {
             "name": "DelfinGroup",
-            "capital": 689.6593409541304
+            "capital": 689.1853537699795
           },
           {
             "name": "MK Kredit",
@@ -446,21 +446,100 @@
             "capital": 0.6449802920500786
           }
         ],
-        "total": 12127.24370152327,
+        "total": 12491.117879640324,
         "countries": 16,
-        "source": "Export Investments dell’11 dicembre 2026, rilevazione successiva"
+        "source": "Export Investments del 12 dicembre 2026"
       },
-      "dailyPartial": {
-        "date": "2026-12-11",
-        "interest": 1.9584784216460767,
-        "premiums": 8.379336539469652,
-        "fees": -7.193660419134675,
-        "withholding": -0.09792392108229116,
-        "movements": 2314,
-        "net": 3.046230620898763
-      },
-      "status": "intraday-unreconciled",
-      "sourceNote": "Valore del conto comunicato dal gestore; estratto giornaliero e due export prestiti. Saldi riepilogativi per prodotto e rendimento dichiarato da Mintos non forniti. Riconciliazione e report completi precedenti conservati separatamente. La giornata corrente non è completa."
+      "dailyPartial": null,
+      "status": "latest-unreconciled",
+      "sourceNote": "Valore comunicato dal gestore e export del 12 dicembre. Estratto riferito all’11 dicembre fino alle 23:49:19; 174 nuovi ID rispetto all’estratto precedente, saldo verificato. Nessun movimento esterno. Riepiloghi per prodotto e report completi precedenti conservati. I periodi a 7 e 30 giorni terminano il 10 dicembre in assenza dei dati giornalieri necessari per ricalcolarli.",
+      "dailyResults": [
+        {
+          "date": "2026-12-07",
+          "interest": 6.033237482658803,
+          "premiums": 20.461363627247817,
+          "fees": -14.901925029138232,
+          "withholding": -0.3016618741329196,
+          "movements": 3372,
+          "net": 11.291014206635467
+        },
+        {
+          "date": "2026-12-08",
+          "interest": 2.52139143391176,
+          "premiums": 13.33369357938756,
+          "fees": -10.749449843186644,
+          "withholding": -0.12606957169557287,
+          "movements": 3047,
+          "net": 4.979565598417103
+        },
+        {
+          "date": "2026-12-09",
+          "interest": 3.6677615856610517,
+          "premiums": 20.83616041141545,
+          "fees": -18.836400363200134,
+          "withholding": -0.18338807928303835,
+          "movements": 3963,
+          "net": 5.484133554593327
+        },
+        {
+          "date": "2026-12-10",
+          "interest": 2.760623664009852,
+          "premiums": 11.99115210915729,
+          "fees": -9.82240078571155,
+          "withholding": -0.13803118320047322,
+          "net": 4.791343804255121,
+          "movements": 3362
+        },
+        {
+          "date": "2026-12-11",
+          "interest": 2.595789276475107,
+          "premiums": 8.42682402962386,
+          "fees": -7.234428429432063,
+          "withholding": -0.12978946382374143,
+          "movements": 2488,
+          "net": 3.658395412843164
+        }
+      ],
+      "depositComparison": {
+        "rate": 0.02,
+        "periods": [
+          {
+            "label": "Ultima giornata",
+            "start": "2026-12-11",
+            "end": "2026-12-11",
+            "days": 1,
+            "net": 3.658395412843164
+          },
+          {
+            "label": "Ultimi 7 giorni",
+            "start": "2026-12-04",
+            "end": "2026-12-10",
+            "days": 7,
+            "net": 37.993537882462654
+          },
+          {
+            "label": "Ultimi 30 giorni",
+            "start": "2026-11-11",
+            "end": "2026-12-10",
+            "days": 30,
+            "net": 142.99681704699452
+          },
+          {
+            "label": "Anno in corso",
+            "start": "2026-01-01",
+            "end": "2026-12-11",
+            "days": 345,
+            "net": 1200.3821598519037
+          },
+          {
+            "label": "Dall’inizio",
+            "start": "2024-05-07",
+            "end": "2026-12-11",
+            "days": 949,
+            "net": 2963.3454965544292
+          }
+        ]
+      }
     }
   },
   "reports": [
