@@ -3,16 +3,16 @@
   "portfolio": {
     "history": [
       {
-        "date": "2026-12-11",
-        "value": 17943.14,
-        "net": 12764.72,
-        "xirr": 17.59,
-        "statementThrough": "2026-12-11 00:00:36"
+        "date": "2026-12-12",
+        "value": 17937.5,
+        "net": 12764.72141835376,
+        "xirr": 17.547966254361402,
+        "statementThrough": "2026-12-12 12:12:57"
       }
     ],
-    "positions": 5440,
-    "volume": 238665.3,
-    "manual": 98.55,
+    "positions": 5470,
+    "volume": 240046.63936493496,
+    "manual": 98.55575868372944,
     "annualVolume": [
       [
         "2024*",
@@ -24,12 +24,12 @@
       ],
       [
         "2026*",
-        180850.96471925505
+        182232.30628351003
       ]
     ],
     "movements": {
-      "date": "2026-12-11",
-      "total": 970602,
+      "date": "2026-12-12",
+      "total": 974752,
       "annual": [
         [
           "2024",
@@ -41,35 +41,35 @@
         ],
         [
           "2026",
-          741677
+          745827
         ]
       ],
-      "raw": 992598,
-      "duplicates": 21996,
-      "statementThrough": "2026-12-11 00:00:36"
+      "raw": 997698,
+      "duplicates": 22946,
+      "statementThrough": "2026-12-12 12:12:57"
     },
     "loanExposure": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "companies": [
         {
           "name": "Luma Finans",
-          "capital": 2508.49
+          "capital": 2569.500000000001
         },
         {
           "name": "ESTO",
-          "capital": 1706.2344852085505
-        },
-        {
-          "name": "Evergreen Finance",
-          "capital": 1662.4905581183307
+          "capital": 1665.6832794084544
         },
         {
           "name": "Imagina Leasing",
-          "capital": 1534.967655406674
+          "capital": 1533.1887344971735
+        },
+        {
+          "name": "Evergreen Finance",
+          "capital": 1216.6641279006246
         },
         {
           "name": "Credifiel",
-          "capital": 1061.5318146787988
+          "capital": 1123.3724521617207
         },
         {
           "name": "Sun Finance",
@@ -77,15 +77,15 @@
         },
         {
           "name": "ID Finance",
-          "capital": 693.7941282380359
+          "capital": 860.9373143305813
         },
         {
           "name": "DelfinGroup",
-          "capital": 693.4411377457928
+          "capital": 689.1853537699795
         },
         {
           "name": "MK Kredit",
-          "capital": 533.3643810524701
+          "capital": 510.1672056904864
         },
         {
           "name": "Financiería Mexi",
@@ -97,11 +97,11 @@
         },
         {
           "name": "Vivalia",
-          "capital": 149.7909064153785
+          "capital": 149.7174687895682
         },
         {
           "name": "Watu Credit",
-          "capital": 149.29001717413487
+          "capital": 148.68311613952457
         },
         {
           "name": "Hoovi Group",
@@ -109,11 +109,11 @@
         },
         {
           "name": "Creditstar",
-          "capital": 81.81268539532915
+          "capital": 81.7278855933128
         },
         {
           "name": "Credius",
-          "capital": 48.2651736780157
+          "capital": 48.65496730462592
         },
         {
           "name": "RestockTech Group",
@@ -121,7 +121,7 @@
         },
         {
           "name": "Iute Group",
-          "capital": 20.480841293428266
+          "capital": 18.74240876186934
         },
         {
           "name": "Pinjam Yuk",
@@ -129,15 +129,15 @@
         },
         {
           "name": "Mozipo Group",
-          "capital": 9.586078047032554
+          "capital": 9.585334757084384
         },
         {
           "name": "BB Finance",
-          "capital": 9.039355038688829
+          "capital": 8.68548145841547
         },
         {
           "name": "CashCredit",
-          "capital": 7.491453751685562
+          "capital": 7.457398802432926
         },
         {
           "name": "Hipocredit",
@@ -145,23 +145,14 @@
         },
         {
           "name": "Jet Finance",
-          "capital": 0.6449802932376103
+          "capital": 0.6449802920500786
         }
       ],
-      "total": 12490.111343839562,
+      "total": 12261.993201961883,
       "countries": 16,
-      "source": "Export Investments dell’11 dicembre 2026"
+      "source": "Export Investments del 12 dicembre 2026 ore 12:19 UTC+2"
     },
     "dailyResults": [
-      {
-        "date": "2026-12-06",
-        "interest": 1.2366556734389873,
-        "premiums": 4.4629619160199585,
-        "fees": -3.8314528049031384,
-        "withholding": -0.06183278367194128,
-        "movements": 1324,
-        "net": 1.806332000883866
-      },
       {
         "date": "2026-12-07",
         "interest": 6.033237482658803,
@@ -197,53 +188,62 @@
         "withholding": -0.13803118320047322,
         "net": 4.791343804255121,
         "movements": 3362
+      },
+      {
+        "date": "2026-12-11",
+        "interest": 2.5957892764751063,
+        "premiums": 8.426824029623855,
+        "fees": -7.234428429432066,
+        "withholding": -0.1297894638237414,
+        "movements": 2488,
+        "net": 3.658395412843154
       }
     ],
     "positionDetails": {
-      "open": 2453,
-      "closed": 2987,
-      "openPending": 43.507712484338484,
-      "closedPending": 230.60099233626437,
+      "open": 2455,
+      "closed": 3015,
+      "openPending": 66.0766648685952,
+      "closedPending": 241.19087463946542,
       "medianClosedDays": 109,
-      "sourceDate": "2026-12-11"
+      "sourceDate": "2026-12-12"
     },
     "depositComparison": {
       "rate": 0.02,
       "periods": [
         {
           "label": "Ultima giornata",
-          "start": "2026-12-10",
-          "end": "2026-12-10",
+          "start": "2026-12-11",
+          "end": "2026-12-11",
           "days": 1,
-          "net": 4.791343804255121
+          "net": 3.658395412843164
         },
         {
           "label": "Ultimi 7 giorni",
-          "start": "2026-12-04",
-          "end": "2026-12-10",
+          "start": "2026-12-05",
+          "end": "2026-12-11",
           "days": 7,
-          "net": 37.993537882462654
+          "net": 36.38016555017126
         },
         {
           "label": "Ultimi 30 giorni",
-          "start": "2026-11-11",
-          "end": "2026-12-10",
+          "start": "2026-11-12",
+          "end": "2026-12-11",
           "days": 30,
-          "net": 142.99681704699452
+          "net": 139.54674963330993
         },
         {
           "label": "Anno in corso",
           "start": "2026-01-01",
-          "end": "2026-12-10",
-          "days": 344,
-          "net": 1196.7237644390605
+          "end": "2026-12-11",
+          "days": 345,
+          "net": 1200.3821598519037
         },
         {
           "label": "Dall’inizio",
           "start": "2024-05-07",
-          "end": "2026-12-10",
-          "days": 948,
-          "net": 2959.687101141586
+          "end": "2026-12-11",
+          "days": 949,
+          "net": 2963.3454965544292
         }
       ]
     },
@@ -308,29 +308,33 @@
       "loanOverdue": 223.15,
       "loanPending": 42.08,
       "loanNominal": 12734.5,
-      "loanPrincipal": 12490.111343839562
+      "loanPrincipal": 12490.111343839562,
+      "asOf": "2026-12-11",
+      "net": 12764.72141835376,
+      "accountValue": 17943.14
     },
     "intraday": {
       "date": "2026-12-12",
-      "statementThrough": "2026-12-12 04:06:48",
-      "value": 17937.99,
-      "net": 12764.721418353762,
-      "xirr": 17.549535874047695,
-      "previousValue": 17933.25,
-      "cash": 1.4661594003877,
-      "previousCash": 0.0036551529047661,
-      "newMovements": 3430,
-      "statementRows": 946,
-      "movementsTotal": 974032,
-      "positions": 5468,
-      "volume": 239999.68936493498,
-      "manual": 98.55523043160204,
+      "statementThrough": "2026-12-12 12:12:57",
+      "value": 17937.5,
+      "net": 12764.72141835376,
+      "xirr": 17.547966254361402,
+      "previousValue": 17937.99,
+      "cash": 227.25677089032,
+      "previousCash": 1.4661594003877,
+      "newMovements": 720,
+      "statementRows": 1666,
+      "movementsTotal": 974752,
+      "positions": 5470,
+      "volume": 240046.63936493496,
+      "manual": 98.55575868372944,
       "positionDetails": {
-        "open": 2453,
+        "open": 2455,
         "closed": 3015,
-        "openPending": 65.67242321788838,
-        "closedPending": 241.1909896394656,
-        "medianClosedDays": 109
+        "openPending": 66.0766648685952,
+        "closedPending": 241.19087463946542,
+        "medianClosedDays": 109,
+        "sourceDate": "2026-12-12"
       },
       "annualVolume": [
         [
@@ -343,7 +347,7 @@
         ],
         [
           "2026*",
-          182185.35628351005
+          182232.30628351003
         ]
       ],
       "loanExposure": {
@@ -351,23 +355,23 @@
         "companies": [
           {
             "name": "Luma Finans",
-            "capital": 2603.6000000000004
+            "capital": 2569.500000000001
           },
           {
             "name": "ESTO",
-            "capital": 1696.6432794084544
+            "capital": 1665.6832794084544
           },
           {
             "name": "Imagina Leasing",
-            "capital": 1536.8666576842056
+            "capital": 1533.1887344971735
           },
           {
             "name": "Evergreen Finance",
-            "capital": 1265.5741279006247
+            "capital": 1216.6641279006246
           },
           {
             "name": "Credifiel",
-            "capital": 1222.3259997012092
+            "capital": 1123.3724521617207
           },
           {
             "name": "Sun Finance",
@@ -375,7 +379,7 @@
           },
           {
             "name": "ID Finance",
-            "capital": 863.0448377576228
+            "capital": 860.9373143305813
           },
           {
             "name": "DelfinGroup",
@@ -383,7 +387,7 @@
           },
           {
             "name": "MK Kredit",
-            "capital": 510.66675425765504
+            "capital": 510.1672056904864
           },
           {
             "name": "Financiería Mexi",
@@ -411,7 +415,7 @@
           },
           {
             "name": "Credius",
-            "capital": 55.03275372629769
+            "capital": 48.65496730462592
           },
           {
             "name": "RestockTech Group",
@@ -446,21 +450,21 @@
             "capital": 0.6449802920500786
           }
         ],
-        "total": 12487.579531104284,
+        "total": 12261.993201961883,
         "countries": 16,
-        "source": "Export Investments del 12 dicembre 2026 ore 04:07 UTC+2"
+        "source": "Export Investments del 12 dicembre 2026 ore 12:19 UTC+2"
       },
       "dailyPartial": {
         "date": "2026-12-12",
-        "interest": 0.9577397390756637,
-        "premiums": 6.839577845547901,
-        "fees": -3.004396517959531,
-        "withholding": -0.04788698695377671,
-        "movements": 946,
-        "net": 4.7450340797102575
+        "interest": 1.9337198395170583,
+        "premiums": 8.099370520029828,
+        "fees": -5.308891667711473,
+        "withholding": -0.09668599197584368,
+        "movements": 1666,
+        "net": 4.62751269985957
       },
       "status": "latest-unreconciled",
-      "sourceNote": "Estratto creato il 12 dicembre alle 04:06:49 UTC+2 (03:06:49 italiane); 946 movimenti nuovi, senza duplicati rispetto all’estratto dell’11 dicembre. Saldo di liquidità verificato, nessun flusso esterno. Il 12 dicembre è parziale; diario e quiz mantengono l’11 dicembre come ultima giornata completa. Riepiloghi per prodotto precedenti; periodi 7 e 30 giorni ancora fino al 10 dicembre.",
+      "sourceNote": "Estratto del 12 dicembre alle 11:19 italiane. Dei 1.666 movimenti di oggi, 720 sono nuovi. Liquidità verificata, nessun versamento o prelievo. Il 12 dicembre è parziale. Diario, quiz e confronti includono le giornate chiuse fino all’11 dicembre. La riconciliazione per prodotto si riferisce all’11 dicembre, ore 00:00:36 Mintos.",
       "dailyResults": [
         {
           "date": "2026-12-07",
@@ -500,12 +504,12 @@
         },
         {
           "date": "2026-12-11",
-          "interest": 2.595789276475107,
-          "premiums": 8.42682402962386,
-          "fees": -7.234428429432063,
-          "withholding": -0.12978946382374143,
+          "interest": 2.5957892764751063,
+          "premiums": 8.426824029623855,
+          "fees": -7.234428429432066,
+          "withholding": -0.1297894638237414,
           "movements": 2488,
-          "net": 3.658395412843164
+          "net": 3.658395412843154
         }
       ],
       "depositComparison": {
@@ -520,17 +524,17 @@
           },
           {
             "label": "Ultimi 7 giorni",
-            "start": "2026-12-04",
-            "end": "2026-12-10",
+            "start": "2026-12-05",
+            "end": "2026-12-11",
             "days": 7,
-            "net": 37.993537882462654
+            "net": 36.38016555017126
           },
           {
             "label": "Ultimi 30 giorni",
-            "start": "2026-11-11",
-            "end": "2026-12-10",
+            "start": "2026-11-12",
+            "end": "2026-12-11",
             "days": 30,
-            "net": 142.99681704699452
+            "net": 139.54674963330993
           },
           {
             "label": "Anno in corso",
@@ -548,9 +552,37 @@
           }
         ]
       },
-      "statementCreated": "2026-12-12T04:06:49+02:00",
-      "completeThrough": "2026-12-11"
-    }
+      "statementCreated": "2026-12-12T12:19:12+02:00",
+      "completeThrough": "2026-12-11",
+      "annualPositions": [
+        [
+          2024,
+          229
+        ],
+        [
+          2025,
+          1156
+        ],
+        [
+          2026,
+          4085
+        ]
+      ]
+    },
+    "annualPositions": [
+      [
+        2024,
+        229
+      ],
+      [
+        2025,
+        1156
+      ],
+      [
+        2026,
+        4085
+      ]
+    ]
   },
   "reports": [
     {
@@ -604,29 +636,29 @@
               ""
             ],
             [
-              "Valore contabile finale (11/12/2026 Mintos)",
-              17943.14,
+              "Valore contabile finale (12/12/2026 Mintos)",
+              17937.5,
               "",
               "",
               ""
             ],
             [
               "Incremento del valore contabile",
-              5178.4185816462395,
+              5172.77858164624,
               "",
               "",
               ""
             ],
             [
               "XIRR annualizzato sul valore contabile",
-              0.17591550711358211,
+              0.17547966254361402,
               "",
               "",
               ""
             ],
             [
               "Incremento contabile / versamenti netti",
-              0.4056820679376871,
+              0.4052402251574843,
               "",
               "",
               ""
@@ -663,50 +695,50 @@
               "Interessi incassati",
               56.57602634423977,
               1041.1891246856567,
-              1741.4779725361625,
-              2839.243123566059
+              1746.0074101664181,
+              2843.7725611963147
             ],
             [
               "Sconti/premi netti",
               146.0272465136329,
               885.3531346086913,
-              907.111638907662,
-              1938.4920200299862
+              923.6378334573158,
+              1955.01821457964
             ],
             [
               "Commissioni",
               -69.59034123447633,
               -241.84791465250973,
-              -1366.2369072464205,
-              -1677.6751631334066
+              -1378.780227343564,
+              -1690.2184832305502
             ],
             [
               "Ritenute",
               -2.8288013172118665,
               -51.915138245485295,
-              -85.6288718469344,
-              -140.37281140963157
+              -85.85534372844717,
+              -140.59928329114433
             ],
             [
               "Saldo componenti registrate",
               130.1841303061845,
               1632.7792063963532,
-              1196.7238323504696,
-              2959.687169053007
+              1205.0096725517226,
+              2967.9730092542604
             ],
             [
               "Volume prestiti (acquisto)",
               13616.24083737317,
-              44198.09224405185,
-              180850.96471925505,
-              238665.2978006802
+              44198.09224405177,
+              182232.30628351003,
+              240046.63936493496
             ],
             [
               "Numero posizioni",
               229,
               1156,
-              4055,
-              5440
+              4085,
+              5470
             ],
             [
               "",
@@ -744,7 +776,7 @@
               ""
             ],
             [
-              "* 2026: fino all’11 dicembre, ore 00:00:36 (orario degli estratti).",
+              "* 2026 fino al 12 dicembre, ore 12:12:57 (orario degli estratti).",
               "",
               "",
               "",
@@ -758,7 +790,7 @@
               ""
             ],
             [
-              "Riconciliazione contabile e rendimento Mintos",
+              "Riconciliazione contabile e rendimento Mintos del 10–11 dicembre (estratto 11/12 ore 00:00:36)",
               "",
               "",
               "",
@@ -957,18 +989,18 @@
             ],
             [
               {
-                "v": 46367,
+                "v": 46368,
                 "style": 2
               },
               "Valore finale comunicato",
-              17943.14
+              17937.5
             ],
             [
               "XIRR ricalcolato",
               "",
               {
                 "f": "XIRR(C2:C15,A2:A15)",
-                "v": 0.17591550711358211,
+                "v": 0.17547966254361402,
                 "style": 3
               }
             ]
@@ -1275,15 +1307,15 @@
               2026,
               "EUR",
               "Capitale ricevuto",
-              12349.4089865229,
-              132527
+              12369.938953772244,
+              132757
             ],
             [
               2026,
               "EUR",
               "Capitale ricevuto dal riacquisto di prestiti",
-              15812.440700781546,
-              14818
+              15906.26492085072,
+              14942
             ],
             [
               2026,
@@ -1296,8 +1328,8 @@
               2026,
               "EUR",
               "Delayed interest income on transit rebuy",
-              13.711961143238394,
-              4845
+              13.71306133784927,
+              4876
             ],
             [
               2026,
@@ -1317,8 +1349,8 @@
               2026,
               "EUR",
               "Interessi ricevuti",
-              820.8901501105914,
-              171514
+              824.2752783270282,
+              172001
             ],
             [
               2026,
@@ -1331,8 +1363,8 @@
               2026,
               "EUR",
               "Interessi ricevuti dal riacquisto di prestiti",
-              116.88304541544943,
-              22689
+              118.02625463465743,
+              22846
             ],
             [
               2026,
@@ -1345,8 +1377,8 @@
               2026,
               "EUR",
               "Investimento",
-              -122617.09036738268,
-              15045
+              -123436.64036738269,
+              15135
             ],
             [
               2026,
@@ -1373,15 +1405,15 @@
               2026,
               "EUR",
               "Operazione sul mercato secondario",
-              87772.00017746646,
-              82106
+              88673.17662556206,
+              82956
             ],
             [
               2026,
               "EUR",
               "Operazione sul mercato secondario - sconto o premio",
-              1253.1711296202516,
-              61765
+              1269.6973241699052,
+              62609
             ],
             [
               2026,
@@ -1450,15 +1482,15 @@
               2026,
               "EUR",
               "Secondary market fee",
-              -1249.5864613847768,
-              59855
+              -1262.1297814819204,
+              60615
             ],
             [
               2026,
               "EUR",
               "Tax withholding",
-              -47.57425783345174,
-              174973
+              -47.800729714964504,
+              175548
             ],
             [
               2026,
@@ -1471,8 +1503,8 @@
               2026,
               "EUR",
               "Trasferimento da investimenti in obbligazioni",
-              6341.086318056552,
-              108
+              6354.152489357922,
+              110
             ]
           ]
         },
@@ -1768,22 +1800,31 @@
               127.4316281666141
             ],
             [
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "Estratto 32",
+              1112,
+              "2026-12-06 00:00:48",
+              "2026-12-06 14:10:25",
+              5.0358417845324785,
+              217.02257295478,
+              211.98673117024433
             ],
             [
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "Estratto 33",
+              1123,
+              "2026-12-06 00:00:48",
+              "2026-12-06 16:40:03",
+              5.0358417845324785,
+              0.066815892971158,
+              -4.969025891561252
+            ],
+            [
+              "Estratto 34",
+              1153,
+              "2026-12-06 00:00:48",
+              "2026-12-06 16:43:35",
+              5.0358417845324785,
+              1.4187261429712,
+              -3.6171156415612913
             ],
             [
               "Estratto 35 (completo 10/12)",
@@ -1804,8 +1845,35 @@
               0.0005976448523004052
             ],
             [
+              "Estratto 37 (11/12 completo)",
+              2488,
+              "2026-12-11 00:00:34",
+              "2026-12-11 23:49:19",
+              9.923526328727776,
+              0.0036551529047661,
+              -9.919871175824682
+            ],
+            [
+              "Estratto 38 (12/12 parziale)",
+              946,
+              "2026-12-12 00:11:40",
+              "2026-12-12 04:06:48",
+              0.003655152904766099,
+              1.4661594003877,
+              1.4625042474824568
+            ],
+            [
+              "Estratto 39 (12/12 parziale)",
+              1666,
+              "2026-12-12 00:11:40",
+              "2026-12-12 12:12:57",
+              0.003655152904766099,
+              227.25677089032,
+              227.2531157374153
+            ],
+            [
               "Righe totali",
-              992598,
+              997698,
               "",
               "",
               "",
@@ -1814,7 +1882,7 @@
             ],
             [
               "Duplicati ID",
-              21996,
+              22946,
               "",
               "",
               "",
@@ -1823,7 +1891,7 @@
             ],
             [
               "Movimenti univoci",
-              970602,
+              974752,
               "",
               "",
               "",
@@ -1832,7 +1900,7 @@
             ],
             [
               "Nota di verifica conteggi",
-              "Conteggio cumulativo della base deduplicata del 10/12 (970.602) e dei due nuovi estratti: 2.164 ID sovrapposti, 1.202 nuovi, zero conflitti. Le righe di controllo storiche archiviate possono differire dalla somma dei file originali; totali qui riferiti ai 36 estratti.",
+              "Nell’ultimo estratto del 12 dicembre ci sono 946 ID già presenti e 720 nuovi. I 4 movimenti del primo estratto dell’11 sono compresi nella giornata completa. Nessun conflitto.",
               "",
               "",
               "",
@@ -1852,15 +1920,6 @@
               "Ritenute (€)",
               "Saldo registrato (€)",
               "Movimenti univoci"
-            ],
-            [
-              "2026-12-06",
-              1.2366556734389873,
-              4.4629619160199585,
-              -3.8314528049031384,
-              -0.06183278367194128,
-              1.806332000883866,
-              1324
             ],
             [
               "2026-12-07",
@@ -1897,6 +1956,15 @@
               -0.13803118320047322,
               4.791343804255121,
               3362
+            ],
+            [
+              "2026-12-11",
+              2.5957892764751063,
+              8.426824029623855,
+              -7.234428429432066,
+              -0.1297894638237414,
+              3.658395412843154,
+              2488
             ],
             [
               "Metodo: saldo delle componenti economiche registrate nell’estratto; non include variazioni di valore, capitale movimentato o imposte italiane residue."
@@ -1999,7 +2067,7 @@
             ],
             [
               "Nota",
-              "Rendimento totale Mintos distinto dai saldi nominali; somma dei rendimenti per categoria e dato complessivo non identici. Le rilevazioni non sono simultanee.",
+              "Rilevazione del 10–11 dicembre 2026, estratto dell’11 alle 00:00:36. I riepiloghi per prodotto e il rendimento totale Mintos sono stati rilevati in momenti diversi. I dati non includono i movimenti successivi.",
               "",
               "",
               ""
@@ -2014,7 +2082,7 @@
           ]
         },
         {
-          "name": "Verifica 11 dicembre",
+          "name": "Verifica 12 dicembre",
           "rows": [
             [
               "Controllo",
@@ -2023,12 +2091,12 @@
             ],
             [
               "Estratti originali esaminati",
-              37,
-              "36 usati; 1 estratto filtrato escluso per sovrapposizione"
+              40,
+              "39 utilizzati e 1 filtrato escluso per sovrapposizione"
             ],
             [
               "Righe esaminate",
-              992713,
+              997813,
               "Comprende 115 righe del file filtrato"
             ],
             [
@@ -2037,18 +2105,18 @@
               "ID, data, categoria e importo coincidono; saldo filtrato diverso"
             ],
             [
-              "Righe dei 36 estratti utilizzati",
-              992598,
+              "Righe dei 39 estratti utilizzati",
+              997698,
               "Prima della deduplicazione"
             ],
             [
-              "Duplicati nei 36 estratti",
-              21996,
+              "Duplicati nei 39 estratti",
+              22946,
               "Deduplicazione per ID di transazione"
             ],
             [
               "Movimenti distinti",
-              970602,
+              974752,
               "Verificato; non equivalgono a compravendite"
             ],
             [
@@ -2063,12 +2131,12 @@
             ],
             [
               "Movimenti 2026",
-              741677,
-              "Fino all’11 dicembre, ore 00:00:36"
+              745827,
+              "Fino al 12 dicembre, ore 12:12:57 Mintos"
             ],
             [
               "Saldo cassa da somma movimenti",
-              9.924123972937227,
+              227.25677089032,
               "Coincide al centesimo con il saldo finale dell’estratto"
             ],
             [
@@ -2084,10 +2152,10 @@
             [
               "XIRR contabile",
               {
-                "v": 0.17591550711359244,
+                "v": 0.17547966254361402,
                 "style": 3
               },
-              "13 flussi esterni; data finale 11/12/2026 come rilevazione Mintos"
+              "13 flussi esterni e valore finale del 12/12/2026"
             ],
             [
               "XIRR al costo obbligazioni",
@@ -2095,85 +2163,85 @@
                 "v": 0.11878934395400956,
                 "style": 3
               },
-              "Scenario contabile, non prezzo di vendita"
+              "Riconciliazione del 10–11 dicembre"
             ],
             [
               "Posizioni attive",
-              2453,
-              "Export originale 11/12/2026"
+              2455,
+              "Export originale 12/12/2026"
             ],
             [
               "Posizioni concluse",
-              2987,
-              "Export originale 11/12/2026"
+              3015,
+              "Export originale 12/12/2026"
             ],
             [
               "Selezione manuale",
               {
-                "v": 0.9854779411764706,
+                "v": 0.9855575868372943,
                 "style": 3
               },
-              "5.361 / 5.440"
+              "5.391 / 5.470"
             ],
             [
               "Volume prestiti",
-              238665.2978006797,
+              240046.63936493496,
               "Importo investito negli export attivi e conclusi"
             ],
             [
               "Capitale residuo prestiti",
-              12490.111343839584,
+              12261.993201961883,
               "24 società, 16 paesi"
             ],
             [
               "Premi/sconti secondario prestiti 2026",
-              1253.1711296202516,
+              1269.6973241699052,
               "Categoria contabile degli estratti"
             ],
             [
               "Commissioni secondario prestiti 2026",
-              -1249.5864613847798,
+              -1262.1297814819204,
               "Categoria contabile degli estratti"
             ],
             [
               "Saldo netto delle due voci",
-              3.5846682354718,
+              7.567542687984769,
               "Non rappresenta utile per lotto"
             ],
             [
-              "Saldo economico 10/12/2026",
-              4.7913438042551215,
-              "Giornata completa: 3.362 movimenti"
+              "Saldo economico 11/12/2026",
+              3.658395412843154,
+              "Giornata completa con 2.488 movimenti"
             ],
             [
               "Scostamento ricostruzione contabile",
               -0.004123972330489778,
-              "Inferiore a un centesimo"
+              "10–11 dicembre · Inferiore a un centesimo"
             ],
             [
               "Differenza nominale/costo obbligazioni",
               1748.74,
-              "Non è utile incassato né perdita certa"
+              "10–11 dicembre · Non è utile incassato né perdita certa"
             ],
             [
               "Scostamento incremento al costo vs rendimento Mintos",
               -158.82141835376,
-              "Da attribuire, non riconciliato"
+              "10–11 dicembre · Da attribuire, non riconciliato"
             ],
             [
               "Differenza somma categorie vs rendimento totale Mintos",
               4.8433185712665,
-              "Da attribuire; schermate non simultanee"
+              "10–11 dicembre · Da attribuire; schermate non simultanee"
             ],
             [
               "Scostamento valore prestiti vs somma voci esposte",
               -20.841343839584,
-              "42,08 sospesi e 223,15 scaduti non additivi automaticamente"
+              "10–11 dicembre · 42,08 sospesi e 223,15 scaduti non additivi automaticamente"
             ],
             [
               "Excel dettaglio pubblicati",
-              "10/12/2026",
-              "2.447 attive / 2.982 concluse; non sostituiti in questo controllo"
+              "12/12/2026",
+              "2.455 attive / 3.015 concluse"
             ],
             [
               "Limite",
@@ -2193,7 +2261,7 @@
           "name": "Sintesi 2026",
           "rows": [
             [
-              "MINTOS | 2026 • Analisi all’11 dicembre",
+              "MINTOS | 2026 • Analisi al 12 dicembre",
               "",
               ""
             ],
@@ -2209,27 +2277,27 @@
             ],
             [
               "Interessi lordi",
-              1741.4779725361425,
+              1746.0074101664181,
               "Prestiti, obbligazioni, Smart Cash"
             ],
             [
               "Sconti e premi",
-              907.111638907663,
+              923.6378334573158,
               "Incassi e addebiti, non P&L realizzato"
             ],
             [
               "Commissioni",
-              -1366.236907246415,
+              -1378.780227343564,
               "Tutte le commissioni registrate"
             ],
             [
               "Ritenute",
-              -85.62887184693818,
+              -85.85534372844717,
               "Trattenute alla fonte"
             ],
             [
               "Saldo economico parziale",
-              1196.7238323504528,
+              1205.0096725517226,
               "Non include tutte le variazioni di valore"
             ],
             [
@@ -2239,22 +2307,22 @@
             ],
             [
               "Importo investito nelle posizioni acquistate nel 2026",
-              180850.96471925505,
+              182232.3062835103,
               "File investimenti aperti + conclusi"
             ],
             [
               "Posizioni acquistate nel 2026",
-              4055,
+              4085,
               "Non singole scritture contabili"
             ],
             [
               "Importo medio per posizione",
-              44.5994980811973,
+              44.61011169730974,
               "Volume / numero posizioni"
             ],
             [
               "Posizioni concluse nel 2026",
-              2388,
+              2416,
               "Include acquisti precedenti al 2026"
             ],
             [
@@ -2269,12 +2337,12 @@
             ],
             [
               "Investimenti manuali",
-              4045,
-              "Su 4.055 posizioni"
+              4075,
+              "Su 4.085 posizioni"
             ],
             [
               "Tasso contrattuale ponderato",
-              0.10807541568016575,
+              0.10805330135375865,
               "Non rendimento effettivo"
             ],
             [
@@ -2294,22 +2362,22 @@
             ],
             [
               "Liquidità finale",
-              9.9241239735801,
+              227.25677089032,
               "Non è il valore del portafoglio"
             ],
             [
               "Capitale residuo prestiti",
-              12490.111343839562,
+              12261.993201961883,
               "File posizioni aperte, nominale"
             ],
             [
               "Luma Finans + ESTO",
-              4214.72448520855,
+              4235.183279408455,
               "Capitale residuo nominale"
             ],
             [
               "Concentrazione delle due società",
-              0.3374449089509004,
+              0.34539109667185575,
               "Quota del capitale residuo prestiti"
             ],
             [
@@ -2468,27 +2536,27 @@
             ],
             [
               "2026-12",
-              36.42198645241001,
-              145.77191198708286,
-              -122.30966627051646,
-              -1.7814940372252366,
-              58.10273813175123,
+              40.951424082665724,
+              162.29810653673655,
+              -134.85298636766,
+              -2.007965918737999,
+              66.38857833300432,
               0,
               0,
               0,
-              9.9241239735801
+              227.25677089032
             ],
             [
               "Totale",
-              1741.4779725361425,
-              907.111638907663,
-              -1366.236907246415,
-              -85.62887184693818,
-              1196.7238323504528,
+              1746.0074101663986,
+              923.6378334573167,
+              -1378.7802273435586,
+              -85.85534372845096,
+              1205.0096725517058,
               4.7214183537603,
               -4900,
               9814.83,
-              9.9241239735801
+              227.25677089032
             ]
           ]
         },
@@ -2504,17 +2572,17 @@
             ],
             [
               "Capitale ricevuto",
-              12349.408986522641,
+              12369.938953771985,
               0,
-              12349.408986522641,
-              132527
+              12369.938953771985,
+              132757
             ],
             [
               "Capitale ricevuto dal riacquisto di prestiti",
-              15812.440700781568,
+              15906.264920850741,
               0,
-              15812.440700781568,
-              14818
+              15906.264920850741,
+              14942
             ],
             [
               "Commissione sul mercato secondario delle obbligazioni",
@@ -2525,10 +2593,10 @@
             ],
             [
               "Delayed interest income on transit rebuy",
-              13.711961143238385,
+              13.713061337849261,
               0,
-              13.711961143238385,
-              4845
+              13.713061337849261,
+              4876
             ],
             [
               "Depositi",
@@ -2546,10 +2614,10 @@
             ],
             [
               "Interessi ricevuti",
-              820.8901501105715,
+              824.2752783270083,
               0,
-              820.8901501105715,
-              171514
+              824.2752783270083,
+              172001
             ],
             [
               "Interessi ricevuti da pagamenti in sospeso",
@@ -2560,10 +2628,10 @@
             ],
             [
               "Interessi ricevuti dal riacquisto di prestiti",
-              116.88304541544952,
+              118.02625463465752,
               0,
-              116.88304541544952,
-              22689
+              118.02625463465752,
+              22846
             ],
             [
               "Interest received - Mintos Smart Cash",
@@ -2575,9 +2643,9 @@
             [
               "Investimento",
               0,
-              -122617.09036738302,
-              -122617.09036738302,
-              15045
+              -123436.64036738302,
+              -123436.64036738302,
+              15135
             ],
             [
               "L'acquirente delle obbligazioni paga al venditore la quota",
@@ -2602,17 +2670,17 @@
             ],
             [
               "Operazione sul mercato secondario",
-              146429.81669212595,
-              -58657.816514658196,
-              87772.00017746781,
-              82106
+              147892.78470447665,
+              -59219.60807891328,
+              88673.17662556337,
+              82956
             ],
             [
               "Operazione sul mercato secondario - sconto o premio",
-              2082.5529121747186,
-              -829.3817825544662,
-              1253.171129620253,
-              61765
+              2099.3045327722493,
+              -829.6072086023432,
+              1269.697324169906,
+              62609
             ],
             [
               "Outgoing Crypto payment",
@@ -2680,16 +2748,16 @@
             [
               "Secondary market fee",
               0,
-              -1249.5864613847714,
-              -1249.5864613847714,
-              59855
+              -1262.129781481915,
+              -1262.129781481915,
+              60615
             ],
             [
               "Tax withholding",
               0,
-              -47.574257833455526,
-              -47.574257833455526,
-              174973
+              -47.80072971496829,
+              -47.80072971496829,
+              175548
             ],
             [
               "Trasferimento a investimenti in obbligazioni",
@@ -2700,10 +2768,10 @@
             ],
             [
               "Trasferimento da investimenti in obbligazioni",
-              6341.086318056553,
+              6354.152489357923,
               0,
-              6341.086318056553,
-              108
+              6354.152489357923,
+              110
             ]
           ]
         },
@@ -2911,8 +2979,32 @@
               0
             ],
             [
+              "11/12 completo",
+              "2026-12-11 00:00:34",
+              "2026-12-11 23:49:19",
+              2488,
+              4,
+              0
+            ],
+            [
+              "12/12 parziale · prima rilevazione",
+              "2026-12-12 00:11:40",
+              "2026-12-12 04:06:48",
+              946,
+              0,
+              0
+            ],
+            [
+              "12/12 parziale · seconda rilevazione",
+              "2026-12-12 00:11:40",
+              "2026-12-12 12:12:57",
+              1666,
+              946,
+              0
+            ],
+            [
               "Fonti posizioni",
-              "Investments e Finished Investments dell’11 dicembre 2026.",
+              "Investments e Finished Investments del 12 dicembre 2026.",
               "",
               "",
               "",
@@ -2928,7 +3020,7 @@
             ],
             [
               "Periodo",
-              "2026-01-01 / 2026-12-11 (fino alle 00:00:36)",
+              "2026-01-01 / 2026-12-12 (fino alle 12:12:57 Mintos)",
               "",
               "",
               "",
@@ -2997,15 +3089,6 @@
               "Movimenti univoci"
             ],
             [
-              "2026-12-06",
-              1.2366556734389873,
-              4.4629619160199585,
-              -3.8314528049031384,
-              -0.06183278367194128,
-              1.806332000883866,
-              1324
-            ],
-            [
               "2026-12-07",
               6.033237482658803,
               20.461363627247817,
@@ -3042,6 +3125,15 @@
               3362
             ],
             [
+              "2026-12-11",
+              2.5957892764751063,
+              8.426824029623855,
+              -7.234428429432066,
+              -0.1297894638237414,
+              3.658395412843154,
+              2488
+            ],
+            [
               "Metodo: saldo delle componenti economiche registrate nell’estratto; non include variazioni di valore, capitale movimentato o imposte italiane residue."
             ]
           ]
@@ -3062,7 +3154,7 @@
               ""
             ],
             [
-              "Sintesi storica  •  07/05/2024 – 11/12/2026  •  Importi in EUR",
+              "Sintesi storica  •  07/05/2024 – 12/12/2026  •  Importi in EUR",
               "",
               ""
             ],
@@ -3078,37 +3170,37 @@
             ],
             [
               "Volume cumulato",
-              238665.2978006802,
+              240046.63936493496,
               "Importi originari; include il capitale reinvestito."
             ],
             [
               "Importo posizioni in portafoglio",
-              121071.21187617487,
+              120427.31999615973,
               "Importo originario delle posizioni non concluse."
             ],
             [
               "Importo posizioni concluse",
-              117594.08592450533,
+              119619.31936877556,
               "Non equivale al capitale effettivamente rimborsato."
             ],
             [
               "Posizioni complessive",
-              5440,
+              5470,
               "Numero di righe nei due estratti."
             ],
             [
               "Posizioni in portafoglio",
-              2453,
+              2455,
               ""
             ],
             [
               "Posizioni concluse",
-              2987,
+              3015,
               ""
             ],
             [
               "Importo medio per posizione",
-              43.87229738983092,
+              43.884211949713944,
               "Volume cumulato / numero di posizioni."
             ],
             [
@@ -3138,12 +3230,12 @@
             ],
             [
               "Posizioni a selezione manuale",
-              0.9854779411764706,
-              "Quota numerica: 5361 posizioni manuali."
+              0.9855575868372943,
+              "Quota numerica su 5.391 posizioni manuali."
             ],
             [
               "Tasso medio contrattuale",
-              0.10911782509238341,
+              0.10909503840323997,
               "Ponderato per importo investito; non è il rendimento."
             ],
             [
@@ -3163,27 +3255,27 @@
             ],
             [
               "Capitale residuo",
-              12490.111343839562,
+              12261.993201961883,
               "Non è il valore di mercato del portafoglio."
             ],
             [
               "Pagamenti in sospeso (totale)",
-              274.10870482060284,
+              307.2675395080608,
               "Somma dei due estratti; non necessariamente perdite."
             ],
             [
               "Luma Finans – capitale residuo",
-              2508.49,
+              2569.500000000001,
               ""
             ],
             [
               "ESTO – capitale residuo",
-              1706.2344852085505,
+              1665.6832794084544,
               ""
             ],
             [
               "Concentrazione prime 2 società",
-              0.3374449089509004,
+              0.34539109667185575,
               "Quota del capitale residuo."
             ],
             [
@@ -3207,7 +3299,7 @@
               ""
             ],
             [
-              "Fonti: export Investments e Finished Investments dell’11 dicembre 2026.",
+              "Fonti: export Investments e Finished Investments del 12 dicembre 2026.",
               "",
               ""
             ]
@@ -3223,18 +3315,18 @@
             ],
             [
               "Selezione manuale",
-              2446,
-              2915
+              2448,
+              2943
             ],
             [
               "Pagamenti in sospeso",
-              43.507712484338484,
-              230.60099233626437
+              66.0766648685952,
+              241.19087463946562
             ],
             [
               "Numero posizioni",
-              2453,
-              2987
+              2455,
+              3015
             ]
           ]
         },
@@ -3248,123 +3340,123 @@
             ],
             [
               "Luma Finans",
-              2508.49,
-              0.20083808149854887
+              2569.500000000001,
+              0.20954994491343287
             ],
             [
               "ESTO",
-              1706.2344852085505,
-              0.13660682745235161
-            ],
-            [
-              "Evergreen Finance",
-              1662.4905581183307,
-              0.13310454265392221
+              1665.6832794084544,
+              0.13584115175842293
             ],
             [
               "Imagina Leasing",
-              1534.967655406674,
-              0.12289463345446947
+              1533.1887344971735,
+              0.12503584933091202
+            ],
+            [
+              "Evergreen Finance",
+              1216.6641279006246,
+              0.09922237827582239
             ],
             [
               "Credifiel",
-              1061.5318146787988,
-              0.08498977995119099
+              1123.3724521617207,
+              0.09161417998355964
             ],
             [
               "Sun Finance",
               936.5214785666066,
-              0.07498103521939559
+              0.07637595806338938
             ],
             [
               "ID Finance",
-              693.7941282380359,
-              0.055547473448283764
+              860.9373143305813,
+              0.07021185708966418
             ],
             [
               "DelfinGroup",
-              693.4411377457928,
-              0.05551921185136716
+              689.1853537699795,
+              0.056205002108442856
             ],
             [
               "MK Kredit",
-              533.3643810524701,
-              0.0427029324534836
+              510.1672056904864,
+              0.041605569118148035
             ],
             [
               "Financiería Mexi",
               319.55607403192687,
-              0.025584725807071367
+              0.02606069574241803
             ],
             [
               "Dinerito",
               181.7269074015236,
-              0.01454966272107381
+              0.014820339924217852
             ],
             [
               "Vivalia",
-              149.7909064153785,
-              0.011992759895552024
+              149.7174687895682,
+              0.012209880263643747
             ],
             [
               "Watu Credit",
-              149.29001717413487,
-              0.011952657031177587
+              148.68311613952457,
+              0.012125525898655343
             ],
             [
               "Hoovi Group",
               145.05,
-              0.011613187105136763
+              0.011829235068960277
             ],
             [
               "Creditstar",
-              81.81268539532915,
-              0.006550196643017216
+              81.7278855933128,
+              0.0066651387133566985
             ],
             [
               "Credius",
-              48.2651736780157,
-              0.0038642708899325625
+              48.65496730462592,
+              0.003967949296925175
             ],
             [
               "RestockTech Group",
               24.541494048542823,
-              0.0019648739208916106
+              0.0020014277976125655
             ],
             [
               "Iute Group",
-              20.480841293428266,
-              0.0016397645088672434
+              18.74240876186934,
+              0.0015284960979158437
             ],
             [
               "Pinjam Yuk",
               10.01,
-              0.0008014340084275697
+              0.0008163436266135288
             ],
             [
               "Mozipo Group",
-              9.586078047032554,
-              0.0007674934020312517
+              9.585334757084384,
+              0.0007817109828074899
             ],
             [
               "BB Finance",
-              9.039355038688829,
-              0.0007237209332923414
+              8.68548145841547,
+              0.0007083254178468977
             ],
             [
               "CashCredit",
-              7.491453751685562,
-              0.0005997907901261853
+              7.457398802432926,
+              0.0006081718265216265
             ],
             [
               "Hipocredit",
               1.98973825537807,
-              0.00015930508548744516
+              0.00016226874559510584
             ],
             [
               "Jet Finance",
-              0.6449802932376103,
-              0.000051639274901719015
+              0.6449802920500786,
+              0.00005259995511552588
             ]
           ]
         }
@@ -3390,13 +3482,13 @@
             ],
             [
               "Ultima giornata",
-              "2026-12-10",
-              "2026-12-10",
+              "2026-12-11",
+              "2026-12-11",
               1,
-              4.791343804255121,
+              3.658395412843164,
               {
                 "f": "E2/D2",
-                "v": 4.791343804255121,
+                "v": 3.658395412843164,
                 "style": 4
               },
               {
@@ -3405,19 +3497,19 @@
               },
               {
                 "f": "IF(F2>0,F2*365/G2,0)",
-                "v": 87442.02442765595,
+                "v": 66765.71628438774,
                 "style": 4
               }
             ],
             [
               "Ultimi 7 giorni",
-              "2026-12-04",
-              "2026-12-10",
+              "2026-12-05",
+              "2026-12-11",
               7,
-              37.993537882462654,
+              36.38016555017126,
               {
                 "f": "E3/D3",
-                "v": 5.427648268923236,
+                "v": 5.197166507167323,
                 "style": 4
               },
               {
@@ -3426,19 +3518,19 @@
               },
               {
                 "f": "IF(F3>0,F3*365/G3,0)",
-                "v": 99054.58090784906,
+                "v": 94848.28875580365,
                 "style": 4
               }
             ],
             [
               "Ultimi 30 giorni",
-              "2026-11-11",
-              "2026-12-10",
+              "2026-11-12",
+              "2026-12-11",
               30,
-              142.99681704699452,
+              139.54674963330993,
               {
                 "f": "E4/D4",
-                "v": 4.76656056823315,
+                "v": 4.651558321110331,
                 "style": 4
               },
               {
@@ -3447,19 +3539,19 @@
               },
               {
                 "f": "IF(F4>0,F4*365/G4,0)",
-                "v": 86989.730370255,
+                "v": 84890.93936026354,
                 "style": 4
               }
             ],
             [
               "Anno in corso",
               "2026-01-01",
-              "2026-12-10",
-              344,
-              1196.7237644390605,
+              "2026-12-11",
+              345,
+              1200.3821598519037,
               {
                 "f": "E5/D5",
-                "v": 3.478848152439129,
+                "v": 3.47936857928088,
                 "style": 4
               },
               {
@@ -3468,19 +3560,19 @@
               },
               {
                 "f": "IF(F5>0,F5*365/G5,0)",
-                "v": 63488.9787820141,
+                "v": 63498.47657187606,
                 "style": 4
               }
             ],
             [
               "Dall’inizio",
               "2024-05-07",
-              "2026-12-10",
-              948,
-              2959.687101141586,
+              "2026-12-11",
+              949,
+              2963.3454965544292,
               {
                 "f": "E6/D6",
-                "v": 3.1220328071113777,
+                "v": 3.12259799426178,
                 "style": 4
               },
               {
@@ -3489,7 +3581,7 @@
               },
               {
                 "f": "IF(F6>0,F6*365/G6,0)",
-                "v": 56977.09872978264,
+                "v": 56987.41339527749,
                 "style": 4
               }
             ]
@@ -3516,7 +3608,7 @@
             ],
             [
               "Limiti",
-              "Rischi, garanzie, fiscalità differenti. Dati fino al 10 dicembre 2026 (giornate complete)."
+              "Rischi, garanzie e fiscalità differenti. Giornate complete fino all’11 dicembre 2026."
             ]
           ]
         }
