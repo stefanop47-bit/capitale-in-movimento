@@ -312,24 +312,24 @@
     },
     "intraday": {
       "date": "2026-12-12",
-      "statementThrough": "2026-12-11 23:49:19",
-      "value": 17933.25,
+      "statementThrough": "2026-12-12 04:06:48",
+      "value": 17937.99,
       "net": 12764.721418353762,
-      "xirr": 17.534351556757056,
-      "previousValue": 17940.19,
-      "cash": 0.0036551529047661,
-      "previousCash": 351.15106947106,
-      "newMovements": 2484,
-      "statementRows": 2488,
-      "movementsTotal": 973086,
-      "positions": 5454,
-      "volume": 239639.5478006799,
-      "manual": 98.55152181884856,
+      "xirr": 17.549535874047695,
+      "previousValue": 17933.25,
+      "cash": 1.4661594003877,
+      "previousCash": 0.0036551529047661,
+      "newMovements": 3430,
+      "statementRows": 946,
+      "movementsTotal": 974032,
+      "positions": 5468,
+      "volume": 239999.68936493498,
+      "manual": 98.55523043160204,
       "positionDetails": {
-        "open": 2445,
-        "closed": 3009,
-        "openPending": 59.34455502742152,
-        "closedPending": 240.06397331727112,
+        "open": 2453,
+        "closed": 3015,
+        "openPending": 65.67242321788838,
+        "closedPending": 241.1909896394656,
         "medianClosedDays": 109
       },
       "annualVolume": [
@@ -343,7 +343,7 @@
         ],
         [
           "2026*",
-          181825.21471925496
+          182185.35628351005
         ]
       ],
       "loanExposure": {
@@ -351,23 +351,23 @@
         "companies": [
           {
             "name": "Luma Finans",
-            "capital": 2508.4900000000007
+            "capital": 2603.6000000000004
           },
           {
             "name": "ESTO",
-            "capital": 1644.5610732048028
-          },
-          {
-            "name": "Evergreen Finance",
-            "capital": 1604.55722198162
+            "capital": 1696.6432794084544
           },
           {
             "name": "Imagina Leasing",
-            "capital": 1533.1800396433034
+            "capital": 1536.8666576842056
+          },
+          {
+            "name": "Evergreen Finance",
+            "capital": 1265.5741279006247
           },
           {
             "name": "Credifiel",
-            "capital": 1038.012109276448
+            "capital": 1222.3259997012092
           },
           {
             "name": "Sun Finance",
@@ -375,7 +375,7 @@
           },
           {
             "name": "ID Finance",
-            "capital": 866.2403544063566
+            "capital": 863.0448377576228
           },
           {
             "name": "DelfinGroup",
@@ -383,7 +383,7 @@
           },
           {
             "name": "MK Kredit",
-            "capital": 513.191790038166
+            "capital": 510.66675425765504
           },
           {
             "name": "Financiería Mexi",
@@ -395,11 +395,11 @@
           },
           {
             "name": "Vivalia",
-            "capital": 149.78339586550274
+            "capital": 149.7174687895682
           },
           {
             "name": "Watu Credit",
-            "capital": 149.08475754857378
+            "capital": 148.68311613952457
           },
           {
             "name": "Hoovi Group",
@@ -407,11 +407,11 @@
           },
           {
             "name": "Creditstar",
-            "capital": 81.77135676033116
+            "capital": 81.7278855933128
           },
           {
             "name": "Credius",
-            "capital": 48.26506094765715
+            "capital": 55.03275372629769
           },
           {
             "name": "RestockTech Group",
@@ -419,7 +419,7 @@
           },
           {
             "name": "Iute Group",
-            "capital": 18.96482509405735
+            "capital": 18.74240876186934
           },
           {
             "name": "Pinjam Yuk",
@@ -427,15 +427,15 @@
           },
           {
             "name": "Mozipo Group",
-            "capital": 9.585740482926674
+            "capital": 9.585334757084384
           },
           {
             "name": "BB Finance",
-            "capital": 8.73879481380284
+            "capital": 8.68548145841547
           },
           {
             "name": "CashCredit",
-            "capital": 7.465333210768667
+            "capital": 7.457398802432926
           },
           {
             "name": "Hipocredit",
@@ -446,13 +446,21 @@
             "capital": 0.6449802920500786
           }
         ],
-        "total": 12491.117879640324,
+        "total": 12487.579531104284,
         "countries": 16,
-        "source": "Export Investments del 12 dicembre 2026"
+        "source": "Export Investments del 12 dicembre 2026 ore 04:07 UTC+2"
       },
-      "dailyPartial": null,
+      "dailyPartial": {
+        "date": "2026-12-12",
+        "interest": 0.9577397390756637,
+        "premiums": 6.839577845547901,
+        "fees": -3.004396517959531,
+        "withholding": -0.04788698695377671,
+        "movements": 946,
+        "net": 4.7450340797102575
+      },
       "status": "latest-unreconciled",
-      "sourceNote": "Export creato il 12 dicembre alle 00:04:18 UTC+2 (11 dicembre ore 23:04:18 italiane). Giornata dell’11 dicembre chiusa secondo il calendario Mintos; ultimo movimento alle 23:49:19. Valore conto comunicato dal gestore. Riepiloghi per prodotto precedenti; periodi 7 e 30 giorni ancora fino al 10 dicembre, con data esplicita.",
+      "sourceNote": "Estratto creato il 12 dicembre alle 04:06:49 UTC+2 (03:06:49 italiane); 946 movimenti nuovi, senza duplicati rispetto all’estratto dell’11 dicembre. Saldo di liquidità verificato, nessun flusso esterno. Il 12 dicembre è parziale; diario e quiz mantengono l’11 dicembre come ultima giornata completa. Riepiloghi per prodotto precedenti; periodi 7 e 30 giorni ancora fino al 10 dicembre.",
       "dailyResults": [
         {
           "date": "2026-12-07",
@@ -540,7 +548,7 @@
           }
         ]
       },
-      "statementCreated": "2026-12-12T00:04:18+02:00",
+      "statementCreated": "2026-12-12T04:06:49+02:00",
       "completeThrough": "2026-12-11"
     }
   },
