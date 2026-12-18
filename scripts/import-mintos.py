@@ -64,7 +64,7 @@ TAX={'Tax withholding',"Ritenuta d'acconto sulle obbligazioni",'Real estate tax 
 DEPOSITS={'Depositi','Deposito con carta, dopo commissione'}
 WITHDRAWALS={'Prelievo'}
 ALIASES={'Deposito con carta %REFERENCE%, dopo commissione in %FEE_ABBREVIATION% %FEE_AMOUNT%':'Deposito con carta, dopo commissione'}
-OTHER={'Capitale ricevuto','Capitale ricevuto dal riacquisto di prestiti','Incoming Mintos Smart Cash payment','Investimento',"L'acquirente delle obbligazioni paga al venditore la quota",'Operazione sul mercato secondario','Outgoing Crypto payment','Outgoing Mintos Smart Cash payment','Pagamento ETF in uscita','Pagamento di investimento in arrivo','Real estate buyer pays to seller for share',"Rimborso del capitale dell'investimento obbligazionario",'Trasferimento a investimenti in obbligazioni','Trasferimento da investimenti in obbligazioni'}
+OTHER={'Capitale ricevuto','Capitale ricevuto dal riacquisto di prestiti','Incoming Mintos Smart Cash payment','Investimento',"L'acquirente delle obbligazioni paga al venditore la quota",'Operazione sul mercato secondario','Outgoing Crypto payment','Outgoing Mintos Smart Cash payment','Pagamento ETF in uscita','Pagamento azionario in uscita','Pagamento di investimento in arrivo','Real estate buyer pays to seller for share',"Rimborso del capitale dell'investimento obbligazionario",'Trasferimento a investimenti in obbligazioni','Trasferimento da investimenti in obbligazioni'}
 def category(value):
     value=ALIASES.get(value,value)
     if value not in INTEREST|PREMIUM|FEES|TAX|DEPOSITS|WITHDRAWALS|OTHER:raise ValueError('Unclassified transaction category; manual review required: '+value)
