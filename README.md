@@ -1,20 +1,22 @@
-# capitale-in-movimento
-Strategia di investimento e monitoraggio del portafoglio
+# Capitale in movimento
 
-## Aggiornamento centralizzato (fase 1)
-- `data/snapshot.json`: aggregati verificati e struttura dei quattro report Excel generati nel browser. Nessun estratto originale o ID di transazione.
-- `portfolio-data.js`, `reports-data.js`: risorse generate, condivise tra le pagine. `data-bindings.js` collega indicatori, tabelle di riconciliazione e confronto deposito.
-- `node scripts/update-data.mjs --check`: controlli di quadratura, date, conteggi, flussi XIRR e report; verifica delle risorse generate. Senza `--check` rigenera le risorse della fotografia corrente.
-- Una nuova fotografia deve essere ricalcolata a partire dagli estratti privati e dai due export, insieme alla rilevazione del saldo Mintos. Per preparare una nuova fotografia: `node scripts/update-data.mjs percorso/nuova-fotografia.json --stage percorso/cartella-nuova`. Il comando valida i dati e genera le risorse JS e i cinque CSV in una cartella separata; non pubblica nulla. Prima del commit verificare i testi e le date, gli XLSX di dettaglio e i dati di categoria, poi inserire in un unico commit tutte le risorse approvate. L’importazione diretta degli XLSX e la pubblicazione completamente automatica richiedono ulteriori collaudi.
+Diario personale dedicato alle Note su prestiti in euro. La pagina iniziale mostra il valore finale stimato e lo XIRR dell'insieme dei prestiti. Le pagine condividono una fotografia aggregata. Gli estratti, i dati identificativi e i report per singolo ISIN devono rimanere fuori da questa directory e dal repository.
 
-## Importazione locale degli estratti privati
-Richiede Python 3 e non necessita di librerie esterne. Esempio generico:
+## Preparare la rilevazione in una copia di lavoro
+
+Richiede Python 3 con openpyxl e SciPy, più Node per i controlli. Predisporre una cartella privata distinta dalla radice del sito per tutti gli input e gli intermedi. Eseguire i comandi senza disattivare gli assert Python.
 
 ```sh
-python scripts/import-mintos.py --active /percorso/Investments.xlsx --finished /percorso/Finished-Investments.xlsx --statements /percorso/archivio/*.xlsx --filtered /percorso/eventuale-estratto-filtrato.xlsx --date AAAA-MM-GG --value 17943.14 --out /percorso/privato/aggregati.json
+python scripts/extract.py ../privato/input.json ../privato/attivi.xlsx ../privato/conclusi.xlsx ../privato/estratti/*.xlsx
+python scripts/calculate.py ../privato/input.json ../privato
+python scripts/build.py ../privato/summary.json
+node scripts/update-data.mjs --check
 ```
 
-Omettere `--filtered` se non ci sono estratti filtrati; gli eventuali file esclusi devono avere tutti i movimenti verificati negli estratti completi. Inserire data e valore contabile della rilevazione effettiva, non il valore esemplificativo. L’importatore legge gli XLSX, verifica categorie note e valute EUR, deduplica i movimenti per ID e controlla la liquidità finale; calcola XIRR, volumi, esposizioni e risultati giornalieri. L'output è un candidato aggregato da integrare con rilevazioni Mintos, riconciliazione per prodotto e quattro report aggiornati; non è il file completo `data/snapshot.json`. Non pubblicare l'archivio privato o i documenti originali. Se compaiono nuove categorie o valute, verificare prima di procedere. La procedura di staging resta separata dalla pubblicazione.
+Usare tutti gli estratti dall'apertura. Verificare che gli export si riferiscano allo stesso momento e che la data dell'ultimo movimento corrisponda al giorno parziale dell'esportazione. Il diario e il quiz escludono quella data. In caso di giorni senza movimenti, cambio di tracciato, denominazioni, valute o categorie, ricontrollare la copertura prima di pubblicare. Il parser verifica i duplicati per ID e confronta le categorie delle Note con l'elenco ISIN. Verificare anche la quadratura con gli aggregati annuali indipendenti dell'estratto e le eccezioni senza ISIN.
 
-## Chiusura giornata Mintos
-La data dell'ultimo movimento non coincide necessariamente con la chiusura dell'estratto. Verificare anche la data di creazione in `docProps/core.xml` del file XLSX e il suo offset, oltre alla copertura del periodo esportato. Per la rilevazione del 12 dicembre 2026 l'export è stato creato alle 00:04:18 +02:00 (23:04:18 dell'11 dicembre in Italia): la giornata dell'11 dicembre è chiusa anche se l'ultimo movimento risale alle 23:49:19. Usare l'ultima giornata chiusa nel quiz e nel diario. Non anticipare il giorno successivo senza un estratto che ne documenti la chiusura.
+La stima finale comprende il capitale residuo al nominale e il capitale in sospeso ricostruito per differenza, limitato ai sospesi dell'export. Una posizione attiva presente anche fra le concluse è una sola storia. Lo XIRR aggregato è calcolato direttamente sui flussi per data, anche per le società. Il report privato contiene i codici con esito del calcolo, le grandezze per la riconciliazione e gli scenari. Le pagine pubbliche comprendono solo aggregati e le società con posizioni attive. Il confronto ipotetico prima delle ritenute considera gli ISIN acquistati esclusivamente sul primario, rivenduti entro la scadenza prevista.
+
+## Controlli
+
+Confrontare gli indicatori statici e quelli interattivi in homepage, Panoramica, Risultati, Metodo, Rischi, Dati e simulatori. Verificare i collegamenti, l'ultima giornata completa, i quattro Excel generati nel browser, i CSV e gli arrotondamenti. Il controllo finale comprende il contenuto della modifica prima della pubblicazione. Conservare le fotografie precedenti nella storia Git. Le versioni storiche anteriori alla revisione del 19 dicembre 2026 usavano l'intero conto e non sono una serie confrontabile.

@@ -1,14 +1,8 @@
-CAPITALE IN MOVIMENTO — Open Data
-Rilevazione del 19 dicembre 2026. Ultimo movimento alle 04:24:37 Mintos. Ultima giornata completa del 18 dicembre 2026.
-
-I CSV sono estratti dai prospetti di analisi presenti nella pagina Dati e report, non estratti originali certificati da Mintos. Formato UTF-8 con BOM, delimitatore ;, decimale punto. Importare in Excel con impostazioni locali appropriate.
-
-movimenti_aggregati_annuali.csv: anno, valuta, categoria, saldo algebrico degli importi contabilizzati, numero di movimenti nel prospetto. I movimenti includono capitale, interessi, premi/sconti, commissioni, imposte e altri trasferimenti; non sono compravendite indipendenti.
-risultati_mensili_2026.csv: componenti economiche registrate, depositi e prelievi, pagamenti in arrivo e liquidità finale; liquidità non significa valore di portafoglio. Dicembre parziale.
-esposizione_societa.csv: capitale nominale residuo per società e quota (frazione), non prezzo di mercato.
-confronto_2_percento.csv: periodo, date, giorni, saldo componenti contabilizzate, media giornaliera, tasso lordo, capitale equivalente. Formula: saldo / giorni * 365 / 0.02. Rischi, garanzie e fiscalità differenti. Non è una previsione né un'offerta.
-
-Limiti: lo XIRR usa flussi datati e valore finale dell'intero conto; il saldo delle componenti registrate non coincide necessariamente con il guadagno complessivo. Non sono pubblicate valorizzazioni storiche del conto. Dati personali finanziari, non consulenza. Nessuna garanzia di completezza di eventuali estratti mancanti.
-
-Riconciliazione del 10–11 dicembre 2026. Il valore del conto comprende obbligazioni al nominale. L'incremento rispetto ai depositi netti non coincide col rendimento dichiarato da Mintos. Il nuovo prospetto riconciliazione.csv distingue flussi, saldi residui e rendimento delle categorie; rendimento e saldi rilevati a orari non perfettamente simultanei.
-I prospetti aggregati sono aggiornati al 19/12/2026; i due file di dettaglio restano al 12/12/2026. Per i confronti al 2% si usano giornate complete fino al 18 dicembre. Il file rilevazione_intragiornaliera.csv contiene i valori del 19 dicembre e il risultato parziale.
+Capitale in movimento | Prestiti in EUR | 2026-12-19 04:24:37 (ultima registrazione)
+Lettura dei file CSV con separatore punto e virgola, decimali con virgola e codifica UTF-8.
+Le percentuali sono espresse in forma decimale. Le società elencate hanno capitale attivo. Gli aggregati includono anche quelle senza posizioni attive.
+In flussi_xirr.csv applicare TIR.X alla colonna D con le date di A. La stima finale comprende il capitale residuo e la quota capitale in transito stimata.
+Il diario raggruppa interessi, premi e sconti, costi e ritenute. L'ultimo giorno e l'ultimo mese sono parziali.
+Il confronto al 2% usa 365 giorni e un tasso lordo ipotetico. Per i saldi negativi non esiste un capitale positivo equivalente.
+La somma dei gruppi per stato esclude 11 movimenti senza ISIN per 0,27 €, inclusi nel totale.
+Nessuna quotazione di vendita. Le simulazioni non sono previsioni. Dettagli su metodo.html e rischi.html.
