@@ -1,4 +1,4 @@
-Capitale in movimento | Prestiti in EUR | 2026-12-19 04:24:37 (ultima registrazione)
+Capitale in movimento | Prestiti in EUR | 2026-12-20 02:00:41 (ultima registrazione)
 Lettura dei file CSV con separatore punto e virgola, decimali con virgola e codifica UTF-8.
 Le percentuali sono espresse in forma decimale. Le società elencate hanno capitale attivo. Gli aggregati includono anche quelle senza posizioni attive.
 In flussi_xirr.csv applicare TIR.X alla colonna D con le date di A. La stima finale comprende il capitale residuo e la quota capitale in transito stimata.
